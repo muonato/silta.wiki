@@ -40,13 +40,17 @@ Released under the terms of the GNU General Public License GPLv3
 
 Socketserver 127.0.0.1:8000
 ```
-## 2. Introduction
-### 2.1 Home view
-Run web browser to open the default URL
+Open web browser and go to default URL
 
 `http://localhost:8000`
 
+You should now be presented with the SILTA application interface
+
 ![silta-1](https://github.com/muonato/silta/assets/43796235/43f56d43-33b3-45f8-a112-1a603ad82133)
+
+## 2. Tutorial
+### 2.1 Start task
+
 
 
 
