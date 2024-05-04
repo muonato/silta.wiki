@@ -9,7 +9,7 @@ Python 3 module version 2.6.0 supported
 
 `$ python3 -c "import sqlite3; print(sqlite3.version)"`
 
-Install module using Python pip installer
+Install module using Python _pip_ installer
 
 `$ python3 -c pip install sqlite3`
 
