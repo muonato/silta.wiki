@@ -16,22 +16,26 @@ Install module using Python _pip_ installer
 
 ### 1.3 Downloading
 Download SILTA from GitHub main branch
+
 `$ wget https://github.com/muonato/silta/archive/refs/heads/main.zip`
 
 ### 1.4 Installing
-b) Change working directory and set file permission to SILTA executable
+Extract from zip file
+
+`$ unzip main.zip`
+
+Change working directory
 
 `$ cd silta-main`
 
+Set file permission to executable
 `$ chmod u+x app.py`
 
-c) Launch the application
-
+Launch SILTA application
 `$ ./app.py`
 
-The background color is `#ffffff` for light mode and `#000000` for dark mode.
 
-## 2. Managing tasks
+## 2. Using SILTA
 
 
 - "[Article title](article-URL)"
