@@ -81,8 +81,15 @@ Tasks may be given specific attributes to describe each in more detail
 
 a) Select task to edit and maximize view to display the properties as described in 2.1
 
-b) Select 'New attribute' in the task toolbar
+b) Select 'New attribute' on the task toolbar
 
 ![silta-8](https://github.com/muonato/silta/assets/43796235/171432a3-9689-48b5-a056-62c83ac43346)
+
+c) Write down name for the attribute and select 'Save'
+
+![silta-9](https://github.com/muonato/silta/assets/43796235/f90a0288-cdfe-49b6-af5a-d9f09d456595)
+
+
+
 
 - "[Article title](article-URL)"
