@@ -1,16 +1,7 @@
-Welcome to the silta wiki!
-
+SILTA - Simple Localized Tasks
 
 ---
-title: 'About <subject>'
-shortTitle: '<subject>'
-intro: 'Article intro. See tips for a great intro below.'
-product: "optional product callout"
-type: overview
-topics:
-  - topic
-versions:
-  - version
+Task management application
 ---
 
 {% comment %}
