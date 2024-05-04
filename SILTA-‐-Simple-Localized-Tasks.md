@@ -48,9 +48,11 @@ You are presented with the SILTA interface on your web browser at default URL `h
 
 
 ## 2. Tutorial
-### 2.1 Start task
+### 2.1 Tasklist
 
-Select 'New task' on the toolbar (+) and task is then displayed below
+Start adding tasks by using the toolbar
+
+a) Select 'New task' on the toolbar (+) and task is displayed below
 
 ![silta-2](https://github.com/muonato/silta/assets/43796235/c7999dda-d342-4a1a-9823-b08f4fe4cde6)
 
