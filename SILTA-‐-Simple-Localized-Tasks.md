@@ -1,5 +1,7 @@
 ### 1. Getting started
-1.1 Download
+**LINUX**
+Download ZIP file from GitHub
+`$ wget https://github.com/muonato/silta/archive/refs/heads/main.zip`
 
-`wget https://github.com/muonato/silta/archive/refs/heads/main.zip`
+Unzip
 - "[Article title](article-URL)"
