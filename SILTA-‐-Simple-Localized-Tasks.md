@@ -1,19 +1,21 @@
 ## 1. Prerequisites
 ### 1.1 Python 3
-Install Python3
+Install using Linux package manager
 
 `$ yum install python3`
 
 ### 1.2 SQLite3 module
-
-`$ python3 -c pip install sqlite3`
-
-b) Verify sqlite3 module (Version 2.6.0 tested)
+Python 3 module version 2.6.0 supported
 
 `$ python3 -c "import sqlite3; print(sqlite3.version)"`
 
-a) Download from GitHub and extract ZIP file
+Install module using Python pip installer
 
+`$ python3 -c pip install sqlite3`
+
+
+### 1.3 Application
+Download SILTA from GitHub
 `$ wget https://github.com/muonato/silta/archive/refs/heads/main.zip`
 
 `$ unzip main.zip`
