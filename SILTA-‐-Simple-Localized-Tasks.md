@@ -56,6 +56,9 @@ a) Select 'New task' on the toolbar (+) and task is displayed below
 
 ![silta-2](https://github.com/muonato/silta/assets/43796235/c7999dda-d342-4a1a-9823-b08f4fe4cde6)
 
+b) Select the task to modify
+
+![silta-3](https://github.com/muonato/silta/assets/43796235/e2bed23e-1c0e-4c74-b59c-163973f61366)
 
 
 - "[Article title](article-URL)"
