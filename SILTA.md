@@ -1,9 +1,5 @@
 SILTA - Simple Localized Tasks
 
-Task management application
----
-Task management application
----
 
 {% comment %}
 - Follow the guidelines in https://docs.github.com/contributing/writing-for-github-docs/content-model#conceptual to write this article.
