@@ -102,5 +102,13 @@ Select slider 'Status update' to change
 
 ![silta-12](https://github.com/muonato/silta/assets/43796235/923d5d48-f354-4a90-a58c-aed60ef6cee9)
 
+### 2.4 Templates
+> [!NOTE]
+> Templates may be used to simplify recurring tasks management
+
+Select 'New template' on the toolbar
+
+![silta-13](https://github.com/muonato/silta/assets/43796235/4550b827-1b47-4c63-b08e-72035e5fec57)
+
 
 - "[Article title](article-URL)"
