@@ -104,7 +104,7 @@ Select slider 'Status update' to change
 
 ### 2.4 Templates
 > [!NOTE]
-> Templates may be used to simplify recurring tasks management
+> Templates may be used to automate recurring tasks management
 
 Select 'New template' on the toolbar
 
