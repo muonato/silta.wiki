@@ -45,6 +45,7 @@ Socketserver 127.0.0.1:8000
 Run web browser to open the default URL
 
 `http://localhost:8000`
+
 ![silta-1](https://github.com/muonato/silta/assets/43796235/43f56d43-33b3-45f8-a112-1a603ad82133)
 
 
