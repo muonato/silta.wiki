@@ -72,7 +72,7 @@ e) Select 'Home' to view your tasklist
 
 ![silta-6](https://github.com/muonato/silta/assets/43796235/785b3801-a35c-4efc-85db-f10674aad7c2)
 
-f) Add more tasks by selecting (+) on the toolbar as required
+f) Add more tasks by repeating steps a) to d) on the toolbar as required
 
 ![silta-7](https://github.com/muonato/silta/assets/43796235/e5a382d2-ae16-4247-8047-7494c412abc3)
 
