@@ -98,7 +98,7 @@ You are presented with the SILTA interface on your web browser at default URL `h
 > [!NOTE]
 > Timestamp represents the moment 'Status update' slider was used
 
-Select slider 'Status update' to change task status
+Select slider 'Status update' to change
 
 ![silta-12](https://github.com/muonato/silta/assets/43796235/923d5d48-f354-4a90-a58c-aed60ef6cee9)
 
