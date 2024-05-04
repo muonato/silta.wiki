@@ -47,7 +47,7 @@ You are presented with the SILTA interface on your web browser at default URL `h
 ![silta-1](https://github.com/muonato/silta/assets/43796235/15cee5fb-7da1-4475-93f3-995136a0c97a)
 
 
-## 2. Tutorial
+## 2. Using SILTA
 ### 2.1 Tasklist
 
 Start adding tasks by using the toolbar
