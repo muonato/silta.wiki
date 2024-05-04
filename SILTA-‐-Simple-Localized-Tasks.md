@@ -90,7 +90,9 @@ c) Write down name for the attribute and select 'Save'
 
 ![silta-9](https://github.com/muonato/silta/assets/43796235/5a972f35-8e71-44c0-8a98-c841786963a2)
 
+d) Maximize view to display the properties, write down attribute details and select 'Save'
 
+![silta-10](https://github.com/muonato/silta/assets/43796235/d85d4d52-3dff-4daf-90e1-65d22c8a05cb)
 
 
 - "[Article title](article-URL)"
