@@ -1,5 +1,6 @@
 SILTA - Simple Localized Tasks
 
+Task management application
 ---
 Task management application
 ---
