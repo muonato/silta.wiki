@@ -68,6 +68,8 @@ d) Write down task name and select 'Save'
 
 ![silta-5](https://github.com/muonato/silta/assets/43796235/1d618a32-58d8-4beb-bf49-4fa62dfa70f3)
 
+e) Select 'Home' to view your tasklist
+
 
 
 - "[Article title](article-URL)"
