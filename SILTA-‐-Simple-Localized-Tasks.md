@@ -33,11 +33,11 @@ Set file permissions to executable
 
 Launch SILTA application
 
-`$ ./app.py
+```$ ./app.py
                 SILTA v1.0 Copyright 2022 -muonato-
 Released under the terms of the GNU General Public License GPLv3
 
-Socketserver 127.0.0.1:8000`
+Socketserver 127.0.0.1:8000```
 
 ## 2. Introduction
 ### 2.1 Home view
