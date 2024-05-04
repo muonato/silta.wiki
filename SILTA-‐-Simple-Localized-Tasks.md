@@ -1,6 +1,10 @@
 ## 1. Quickstart
 
-a) Install Python3
+a) Install Python3 with SQLite3 module
+
+`$ yum install python3`
+
+`$ python3 -c pip install sqlite3`
 
 b) Python sqlite3 module version 2.6.0
 
