@@ -5,11 +5,11 @@ Install using Linux package manager
 `$ yum install python3`
 
 ### 1.2 SQLite3 module
-a. Python 3 module version 2.6.0 supported
+**a)** Python 3 module version 2.6.0 supported
 
 `$ python3 -c "import sqlite3; print(sqlite3.version)"`
 
-b. Install module using Python _pip_ installer
+**b)** Install module using Python _pip_ installer
 
 `$ python3 -c pip install sqlite3`
 
@@ -19,11 +19,11 @@ Download SILTA from GitHub main branch
 `$ wget https://github.com/muonato/silta/archive/refs/heads/main.zip`
 
 ### 1.4 Install
-a) Extract from zip file
+**a)** Extract from zip file
 
 `$ unzip main.zip`
 
-b) Change working directory
+**b)** Change working directory
 
 `$ cd silta-main`
 
