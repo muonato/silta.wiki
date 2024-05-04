@@ -64,5 +64,10 @@ c) Maximize view to display the properties
 
 ![silta-4](https://github.com/muonato/silta/assets/43796235/29815bd7-7a86-4b76-8caa-4bd607e46b64)
 
+d) Write down task name and select 'Save'
+
+![silta-5](https://github.com/muonato/silta/assets/43796235/1d618a32-58d8-4beb-bf49-4fa62dfa70f3)
+
+
 
 - "[Article title](article-URL)"
