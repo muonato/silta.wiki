@@ -16,7 +16,7 @@ a) Download from GitHub and extract ZIP file
 
 `$ unzip main.zip`
 
-b) Change working directory and set file permission to executable
+b) Change working directory and set file permission to SILTA executable
 
 `$ cd silta-main`
 
@@ -25,6 +25,8 @@ b) Change working directory and set file permission to executable
 c) Launch the application
 
 `$ ./app.py`
+
+The background color is `#ffffff` for light mode and `#000000` for dark mode.
 
 ## 2. Managing tasks
 
