@@ -49,8 +49,8 @@ You are presented with the SILTA interface on your web browser at default URL `h
 
 ## 2. Using SILTA
 ### 2.1 Tasklist
-
-Start adding tasks by using the toolbar
+> [!NOTE]
+> Tasks appear listed below the toolbar
 
 a) Select 'New task' on the toolbar (+)
 
