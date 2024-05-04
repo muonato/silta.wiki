@@ -1,8 +1,10 @@
 ## 1. Prerequisites
 ### 1.1 Python 3
-a) Install Python3 with SQLite3 module
+Install Python3
 
 `$ yum install python3`
+
+### 1.2 SQLite3 module
 
 `$ python3 -c pip install sqlite3`
 
