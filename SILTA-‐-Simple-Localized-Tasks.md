@@ -15,9 +15,11 @@ b) Change working directory and set file permission to executable
 
 c) Start the application
 
-`$ ./app.py
+`$ ./app.py`
 
 **Windows**
+
+### 2. Managing tasks
 
 
 - "[Article title](article-URL)"
