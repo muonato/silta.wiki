@@ -94,5 +94,13 @@ You are presented with the SILTA interface on your web browser at default URL `h
 
 ![silta-10](https://github.com/muonato/silta/assets/43796235/d85d4d52-3dff-4daf-90e1-65d22c8a05cb)
 
+### 2.3 Status
+> [!NOTE]
+> Status timestamp represents the moment 'Status update' slider was selected
+
+Select slider 'Status update' to modify
+
+![silta-12](https://github.com/muonato/silta/assets/43796235/923d5d48-f354-4a90-a58c-aed60ef6cee9)
+
 
 - "[Article title](article-URL)"
