@@ -19,19 +19,19 @@ Download SILTA from GitHub main branch
 `$ wget https://github.com/muonato/silta/archive/refs/heads/main.zip`
 
 ### 1.4 Install
-a. Extract from zip file
+a) Extract from zip file
 
 `$ unzip main.zip`
 
-b. Change working directory
+b) Change working directory
 
 `$ cd silta-main`
 
-c. Set file permissions to executable
+c) Set file permissions to executable
 
 `$ chmod u+x app.py`
 
-### 1.5 Run
+### 1.5 Launch
 Launch SILTA by running the application file
 
 ```
@@ -42,7 +42,7 @@ Released under the terms of the GNU General Public License GPLv3
 Socketserver 127.0.0.1:8000
 ```
 
-You are presented with the SILTA application interface on your web browser at `http://localhost:8000`
+You are presented with the SILTA interface on your web browser at default URL `http://localhost:8000`
 
 ![silta-1](https://github.com/muonato/silta/assets/43796235/15cee5fb-7da1-4475-93f3-995136a0c97a)
 
