@@ -52,13 +52,17 @@ You are presented with the SILTA interface on your web browser at default URL `h
 
 Start adding tasks by using the toolbar
 
-a) Select 'New task' on the toolbar (+) and task is displayed below
+a) Select 'New task' on the toolbar (+)
 
 ![silta-2](https://github.com/muonato/silta/assets/43796235/c7999dda-d342-4a1a-9823-b08f4fe4cde6)
 
-b) Select the task to modify
+b) Select the task to edit
 
 ![silta-3](https://github.com/muonato/silta/assets/43796235/e2bed23e-1c0e-4c74-b59c-163973f61366)
+
+c) Maximize view to display the properties
+
+![silta-4](https://github.com/muonato/silta/assets/43796235/29815bd7-7a86-4b76-8caa-4bd607e46b64)
 
 
 - "[Article title](article-URL)"
