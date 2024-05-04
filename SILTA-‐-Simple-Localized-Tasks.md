@@ -1,4 +1,4 @@
-## 1. Quickstart
+## 1. Prerequisites
 
 a) Install Python3 with SQLite3 module
 
@@ -6,15 +6,18 @@ a) Install Python3 with SQLite3 module
 
 `$ python3 -c pip install sqlite3`
 
-b) Python sqlite3 module version 2.6.0
 
-`$ python3 -c "import sqlite3; print(sqlite3.version)"'
+b) Verify sqlite3 module (Version 2.6.0 tested)
+
+`$ python3 -c "import sqlite3; print(sqlite3.version)"`
+
 
 a) Download from GitHub and extract ZIP file
 
 `$ wget https://github.com/muonato/silta/archive/refs/heads/main.zip`
 
 `$ unzip main.zip`
+
 
 b) Change working directory and set file permission to executable
 
