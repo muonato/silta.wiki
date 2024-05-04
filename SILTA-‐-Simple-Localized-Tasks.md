@@ -41,11 +41,8 @@ Released under the terms of the GNU General Public License GPLv3
 
 Socketserver 127.0.0.1:8000
 ```
-Open your web browser and go to default URL
 
-`http://localhost:8000`
-
-You should now be presented with the SILTA application interface
+You are presented with the SILTA application interface on your web browser at `http://localhost:8000`
 
 ![silta-1](https://github.com/muonato/silta/assets/43796235/15cee5fb-7da1-4475-93f3-995136a0c97a)
 
