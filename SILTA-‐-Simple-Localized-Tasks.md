@@ -88,7 +88,7 @@ b) Select 'New attribute' on the task toolbar
 
 c) Write down name for the attribute and select 'Save'
 
-![silta-9](https://github.com/muonato/silta/assets/43796235/f90a0288-cdfe-49b6-af5a-d9f09d456595)
+![silta-9](https://github.com/muonato/silta/assets/43796235/5a972f35-8e71-44c0-8a98-c841786963a2)
 
 
 
