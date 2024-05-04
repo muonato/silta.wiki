@@ -47,7 +47,8 @@ Open your web browser and go to default URL
 
 You should now be presented with the SILTA application interface
 
-![silta-1](https://github.com/muonato/silta/assets/43796235/43f56d43-33b3-45f8-a112-1a603ad82133)
+![silta-1](https://github.com/muonato/silta/assets/43796235/15cee5fb-7da1-4475-93f3-995136a0c97a)
+
 
 ## 2. Tutorial
 ### 2.1 Start task
