@@ -1,4 +1,4 @@
-## 1. Prerequisites
+## 1. Getting started
 ### 1.1 Python 3
 Install using Linux package manager
 
@@ -33,8 +33,12 @@ Set file permission to executable
 Launch SILTA application
 `$ ./app.py`
 
+## 2. Introduction
+### 2.1 Home view
+Run web browser to open the default URL
 
-## 2. Using SILTA
+`http://localhost:8000`
+
 
 
 - "[Article title](article-URL)"
