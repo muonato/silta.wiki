@@ -6,6 +6,9 @@ a) Install Python3 with SQLite3 module
 
 `$ python3 -c pip install sqlite3`
 
+
+
+
 b) Verify sqlite3 module (Version 2.6.0 tested)
 
 `$ python3 -c "import sqlite3; print(sqlite3.version)"`
