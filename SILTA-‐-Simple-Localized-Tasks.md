@@ -5,11 +5,11 @@ Install using Linux package manager
 `$ yum install python3`
 
 ### 1.2 SQLite3 module
-Python 3 module version 2.6.0 supported
+a. Python 3 module version 2.6.0 supported
 
 `$ python3 -c "import sqlite3; print(sqlite3.version)"`
 
-Install module using Python _pip_ installer
+b. Install module using Python _pip_ installer
 
 `$ python3 -c pip install sqlite3`
 
@@ -19,19 +19,20 @@ Download SILTA from GitHub main branch
 `$ wget https://github.com/muonato/silta/archive/refs/heads/main.zip`
 
 ### 1.4 Install
-Extract from zip file
+a. Extract from zip file
 
 `$ unzip main.zip`
 
-Change working directory
+b. Change working directory
 
 `$ cd silta-main`
 
-Set file permissions to executable
+c. Set file permissions to executable
 
 `$ chmod u+x app.py`
 
-Launch SILTA application
+### 1.5 Run
+Launch SILTA by running the application file
 
 ```
 $ ./app.py
@@ -40,7 +41,7 @@ Released under the terms of the GNU General Public License GPLv3
 
 Socketserver 127.0.0.1:8000
 ```
-Open web browser and go to default URL
+Open your web browser and go to default URL
 
 `http://localhost:8000`
 
