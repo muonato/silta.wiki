@@ -77,7 +77,8 @@ f) Add more tasks by repeating steps a) to d) on the toolbar as required
 ![silta-7](https://github.com/muonato/silta/assets/43796235/e5a382d2-ae16-4247-8047-7494c412abc3)
 
 ### 2.2 Attributes
-Tasks may be given specific attributes to describe each in more detail
+> [!NOTE]
+> Tasks may be given specific attributes to describe each in more detail
 
 a) Select task to edit and maximize view to display the properties as described in 2.1
 
