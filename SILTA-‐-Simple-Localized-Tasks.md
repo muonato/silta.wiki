@@ -1,5 +1,10 @@
-### 1. Quickstart
-**Linux**
+## 1. Quickstart
+
+a) Install Python3
+
+b) Python sqlite3 module version 2.6.0
+
+`$ python3 -c "import sqlite3; print(sqlite3.version)"'
 
 a) Download from GitHub and extract ZIP file
 
@@ -17,14 +22,9 @@ c) Launch the application
 
 `$ ./app.py`
 
-**Windows**
-
-TODO
-
-**Web browser**
 
 
-### 2. Managing tasks
+## 2. Managing tasks
 
 
 - "[Article title](article-URL)"
