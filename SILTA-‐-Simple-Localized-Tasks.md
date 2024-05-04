@@ -1,6 +1,6 @@
 # About
 
-Simple Localized Tasks
+Single-user application for web browser.
 
 # 1. Getting started
 
