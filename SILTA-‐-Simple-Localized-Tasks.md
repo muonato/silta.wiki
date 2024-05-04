@@ -27,10 +27,12 @@ Change working directory
 
 `$ cd silta-main`
 
-Set file permission to executable
+Set file permissions to executable
+
 `$ chmod u+x app.py`
 
 Launch SILTA application
+
 `$ ./app.py`
 
 ## 2. Introduction
