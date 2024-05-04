@@ -1,4 +1,4 @@
-### 1. Getting started
+### 1. Quickstart
 **Linux**
 
 a) Download from GitHub and extract ZIP file
@@ -13,11 +13,16 @@ b) Change working directory and set file permission to executable
 
 `$ chmod u+x app.py`
 
-c) Start the application
+c) Launch the application
 
 `$ ./app.py`
 
 **Windows**
+
+TODO
+
+**Web browser**
+
 
 ### 2. Managing tasks
 
