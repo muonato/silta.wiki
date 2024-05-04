@@ -14,12 +14,11 @@ Install module using Python _pip_ installer
 `$ python3 -c pip install sqlite3`
 
 
-### 1.3 Application
-Download SILTA from GitHub
+### 1.3 Downloading
+Download SILTA from GitHub main branch
 `$ wget https://github.com/muonato/silta/archive/refs/heads/main.zip`
 
-`$ unzip main.zip`
-
+### 1.4 Installing
 b) Change working directory and set file permission to SILTA executable
 
 `$ cd silta-main`
