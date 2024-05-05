@@ -122,9 +122,10 @@ Select slider 'Status update' to change
 
 ![silta-18](https://github.com/muonato/silta/assets/43796235/638c2db8-f53c-4424-af38-82dac8b306db)
 
-**e)** Select 'Templates' on the task toolbar to list available templates and select on list to import template
+**e)** Select 'Templates' on the task toolbar to list available templates and select to import 
 
 ![silta-19](https://github.com/muonato/silta/assets/43796235/1a75714e-f0d7-49dc-b850-85eacfd2ada7)
 
+**f)** Tasks on template are now included in the main task defined in step d)
 
 - "[Article title](article-URL)"
