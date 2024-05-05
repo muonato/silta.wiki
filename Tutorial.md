@@ -106,9 +106,9 @@ Select slider 'Status update' to change
 > [!NOTE]
 > Templates may be used to automate recurring tasks management
 
-Select 'New template' on the toolbar
+**a)** Select 'New template' on the toolbar
 
-![silta-14](https://github.com/muonato/silta/assets/43796235/ad306394-09b0-4478-9c82-be894870e7e5)
+![silta-14](https://github.com/muonato/silta/assets/43796235/0e80f7f5-d0ee-4100-acf4-147e1144f47d)
 
 
 
