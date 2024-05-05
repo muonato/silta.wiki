@@ -110,6 +110,6 @@ Select slider 'Status update' to change
 
 ![silta-14](https://github.com/muonato/silta/assets/43796235/0e80f7f5-d0ee-4100-acf4-147e1144f47d)
 
-
+**b)** Select the new template to edit, maximize view to display properties, edit Task name and select 'Save'
 
 - "[Article title](article-URL)"
