@@ -116,6 +116,7 @@ Select slider 'Status update' to change
 
 **c)** Select 'New task' on the toolbar (+) to add tasks on template
 
-![silta-16](https://github.com/muonato/silta/assets/43796235/148a43ab-6a92-4d61-b478-3fa360f38d14)
+![silta-17](https://github.com/muonato/silta/assets/43796235/713a4728-e066-4cea-a1f7-bd812eaff2bc)
+
 
 - "[Article title](article-URL)"
