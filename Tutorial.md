@@ -128,4 +128,7 @@ Select slider 'Status update' to change
 
 **f)** Tasks on template are now included in the main task defined in step d)
 
+![silta-19](https://github.com/muonato/silta/assets/43796235/4bcbcb2c-812f-4340-b38a-b30ddf3ebd8f)
+
+
 - "[Article title](article-URL)"
