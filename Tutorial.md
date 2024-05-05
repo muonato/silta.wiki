@@ -108,7 +108,8 @@ Select slider 'Status update' to change
 
 Select 'New template' on the toolbar
 
-![silta-13](https://github.com/muonato/silta/assets/43796235/4550b827-1b47-4c63-b08e-72035e5fec57)
+![silta-14](https://github.com/muonato/silta/assets/43796235/ad306394-09b0-4478-9c82-be894870e7e5)
+
 
 
 - "[Article title](article-URL)"
