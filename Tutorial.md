@@ -96,7 +96,7 @@ You are presented with the SILTA interface on your web browser at default URL `h
 
 ### 2.3 Status
 > [!NOTE]
-> Timestamp represents the moment 'Status update' slider was used
+> Timestamp represents the moment task status was updated using slider button
 
 Select slider 'Status update' to change
 
