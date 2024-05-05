@@ -68,7 +68,7 @@ You are presented with the SILTA interface on your web browser at default URL `h
 
 ![silta-5](https://github.com/muonato/silta/assets/43796235/1d618a32-58d8-4beb-bf49-4fa62dfa70f3)
 
-**e)** Select 'Home' to view your tasklist
+**e)** Select 'SILTA' to display your tasklist in the 'Home' view
 
 ![silta-6](https://github.com/muonato/silta/assets/43796235/785b3801-a35c-4efc-85db-f10674aad7c2)
 
@@ -114,9 +114,14 @@ Select slider 'Status update' to change
 
 ![silta-15](https://github.com/muonato/silta/assets/43796235/855df860-3958-43a9-bfec-d058e0a17dce)
 
-**c)** Select 'New task' on the toolbar (+) to add tasks on template
+**c)** Select 'New task' on the toolbar (+) to add tasks on template (see 2.1 Tasklist for details)
 
 ![silta-17](https://github.com/muonato/silta/assets/43796235/713a4728-e066-4cea-a1f7-bd812eaff2bc)
+
+**d)** Select 'SILTA' to display the 'Home' view and (+) on toolbar to add new task
+
+![silta-18](https://github.com/muonato/silta/assets/43796235/638c2db8-f53c-4424-af38-82dac8b306db)
+
 
 
 - "[Article title](article-URL)"
