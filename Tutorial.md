@@ -104,7 +104,7 @@ Select slider 'Status update' to change
 
 ### 2.4 Templates
 > [!NOTE]
-> Templates may be used to automate recurring tasks management
+> Templates may be used to define recurring tasks as processes
 
 **a)** Select 'New template' on the toolbar
 
@@ -114,5 +114,8 @@ Select slider 'Status update' to change
 
 ![silta-15](https://github.com/muonato/silta/assets/43796235/855df860-3958-43a9-bfec-d058e0a17dce)
 
+**c)** Select 'New task' on the toolbar (+) to add tasks on template
+
+![silta-16](https://github.com/muonato/silta/assets/43796235/148a43ab-6a92-4d61-b478-3fa360f38d14)
 
 - "[Article title](article-URL)"
