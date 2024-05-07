@@ -1,10 +1,10 @@
-### Tasklist
+### Task
 > [!NOTE]
-> Tasks appear listed below the toolbar
+> Tasks appear listed below the main toolbar
 
-Select 'New task' on the toolbar (+)
+1. Select 'New task' on the toolbar (+)
 
-![silta-2](https://github.com/muonato/silta/assets/43796235/c7999dda-d342-4a1a-9823-b08f4fe4cde6)
+![task-1](https://github.com/muonato/silta/assets/43796235/a43ea84c-73f2-450d-9d69-aedef064c70e)
 
 Select the task to edit
 
