@@ -81,4 +81,4 @@ Tasks on template are now included in the main task defined in step d)
 ![silta-20](https://github.com/muonato/silta/assets/43796235/1733f10f-2303-430c-85d3-2f75ba9d1a66)
 
 
-Previous "[Article title](article-URL)"
+Previous "[Getting Started](https://github.com/muonato/silta/wiki/Getting-started)"
