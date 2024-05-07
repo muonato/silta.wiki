@@ -39,5 +39,9 @@
 
 ![attribute-4](https://github.com/muonato/silta/assets/43796235/37b334cd-4333-469e-a074-218fa6ad029e)
 
+* Input attribute text and select 'Save'
+
+![attribute-5](https://github.com/muonato/silta/assets/43796235/3143f9e1-e71b-4bf0-bb87-6f549f3540ac)
+
 
 Previous "[Getting Started](Getting-started)"
