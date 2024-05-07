@@ -1,10 +1,10 @@
 Getting started
 ### Linux
-**1. Install python using Linux package manager**
-
+**Install python using Linux package manager**
+----------------------------------------------
 `$ yum install python3`
 
-**2. Test sqlite3 module - version 2.6.0 supported**
+**Test sqlite3 module - version 2.6.0 supported**
 
 `$ python3 -c "import sqlite3; print(sqlite3.version)"`
 
