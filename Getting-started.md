@@ -4,9 +4,9 @@ Getting started
 
 - `$ yum install python3`
 
-* Verify sqlite3 module
+2. Verify sqlite3 module
 
-`$ python3 -c "import sqlite3; print(sqlite3.version)"`
+- `$ python3 -c "import sqlite3; print(sqlite3.version)"`
 
 * Install sqlite3 module as required
 
