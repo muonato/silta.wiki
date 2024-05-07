@@ -1,26 +1,26 @@
 Getting started
 ### Linux
-Install python using Linux package manager
+* Install python using Linux package manager
 
 `$ yum install python3`
 
-Test sqlite3 module - version 2.6.0 supported
+* Verify sqlite3 module
 
 `$ python3 -c "import sqlite3; print(sqlite3.version)"`
 
-Install sqlite3 module as required
+* Install sqlite3 module as required
 
 `$ python3 -c pip install sqlite3`
 
-Download SILTA from GitHub main branch
+* Download SILTA from GitHub main branch
 
 `$ wget https://github.com/muonato/silta/archive/refs/heads/main.zip`
 
-Extract SILTA zip file
+* Extract SILTA zip file
 
 `$ unzip main.zip`
 
-Change working directory
+* Change working directory
 
 `$ cd silta-main`
 
@@ -72,4 +72,4 @@ Open the SILTA interface on your web browser at default URL `http://localhost:80
 
 ![silta-1](https://github.com/muonato/silta/assets/43796235/15cee5fb-7da1-4475-93f3-995136a0c97a)
 
-Next up: "[Using SILTA](wiki/Using-SILTA)"
+Next up: "[Using SILTA](Using-SILTA)"
