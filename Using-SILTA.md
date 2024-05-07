@@ -31,6 +31,9 @@
 
 ![attribute-2](https://github.com/muonato/silta/assets/43796235/b064a7a5-7b3e-4ba9-b538-85b381a9e3c7)
 
+* Select attribute type 'Text' from the pull-down menu
+
+![attribute-3](https://github.com/muonato/silta/assets/43796235/b43ecf92-c474-4fdc-9f07-c29f7ff06872)
 
 
 Previous "[Getting Started](Getting-started)"
