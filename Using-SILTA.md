@@ -54,7 +54,7 @@ Select slider 'Status update' to change
 
 ### Templates
 > [!NOTE]
-> Templates may be used to define recurring tasks as processes
+> Templates may be used to import tasks as predefined processes
 
 Select 'New template' on the toolbar
 
