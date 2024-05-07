@@ -1,6 +1,6 @@
 ### Task
 > [!NOTE]
-> Task is the core element in SILTA
+> Task management begins with the task
 
 * Select 'New task' on the toolbar (+)
 
@@ -18,6 +18,19 @@
 
 ![task-5](https://github.com/muonato/silta/assets/43796235/416a9932-c505-4290-9a97-66c34bbc7fd9)
 
-* Task is now listed below the main toolbar
+
+### Attribute
+> [!NOTE]
+> Attributes describe tasks in more detail
+
+* Select the task to edit
+
+![attribute-1](https://github.com/muonato/silta/assets/43796235/700a4f6a-0790-4b5f-9fb5-3f3410082378)
+
+* Select 'New attribute' in the task toolbar
+
+![attribute-2](https://github.com/muonato/silta/assets/43796235/b064a7a5-7b3e-4ba9-b538-85b381a9e3c7)
+
+
 
 Previous "[Getting Started](Getting-started)"
