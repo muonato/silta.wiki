@@ -10,5 +10,9 @@
 
 ![task-2](https://github.com/muonato/silta/assets/43796235/3c73db3e-22a3-4baf-aa02-5bdbfa37b923)
 
+3. Edit task name
+
+![task-4](https://github.com/muonato/silta/assets/43796235/9d88962d-53df-4c15-837a-b3a780c3c95e)
+
 
 Previous "[Getting Started](Getting-started)"
