@@ -1,5 +1,5 @@
-## 1. Getting started
-### 1.1 Linux
+Getting started
+### Linux
 **a)** Install python using Linux package manager
 
 `$ yum install python3`
@@ -29,9 +29,6 @@
 `$ chmod u+x app.py`
 
 **h)** Launch SILTA by running the application file
-
-### 1.2 Windows
-
 ```
 $ ./app.py
                 SILTA v1.0 Copyright 2022 -muonato-
@@ -39,6 +36,12 @@ Released under the terms of the GNU General Public License GPLv3
 
 Socketserver 127.0.0.1:8000
 ```
+
+### Windows
+
+https://docs.python.org/3.12/using/windows.html
+
+### Running SILTA
 
 You are presented with the SILTA interface on your web browser at default URL `http://localhost:8000`
 
