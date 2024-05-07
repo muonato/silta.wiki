@@ -44,7 +44,7 @@ Maximize view to display the properties, write down attribute details and select
 
 ![silta-10](https://github.com/muonato/silta/assets/43796235/d85d4d52-3dff-4daf-90e1-65d22c8a05cb)
 
-### 2.3 Status
+###Status
 > [!NOTE]
 > Timestamp represents the moment task status was updated using slider button
 
@@ -52,7 +52,7 @@ Select slider 'Status update' to change
 
 ![silta-12](https://github.com/muonato/silta/assets/43796235/923d5d48-f354-4a90-a58c-aed60ef6cee9)
 
-### 2.4 Templates
+###Templates
 > [!NOTE]
 > Templates may be used to define recurring tasks as processes
 
