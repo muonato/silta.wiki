@@ -1,6 +1,6 @@
 Getting started
 ### Linux
-**Install python using Linux package manager**
+Install python using Linux package manager
 
 `$ yum install python3`
 
