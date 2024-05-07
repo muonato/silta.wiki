@@ -43,5 +43,9 @@
 
 ![attribute-5](https://github.com/muonato/silta/assets/43796235/3143f9e1-e71b-4bf0-bb87-6f549f3540ac)
 
+* Attribute is updated on the task
+
+![attribute-6](https://github.com/muonato/silta/assets/43796235/f6150e26-b1c6-45e7-b748-7f7fdb1cbde8)
+
 
 Previous "[Getting Started](Getting-started)"
