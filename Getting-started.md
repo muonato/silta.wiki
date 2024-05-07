@@ -4,31 +4,31 @@ Install python using Linux package manager
 
 `$ yum install python3`
 
-**Test sqlite3 module - version 2.6.0 supported**
+Test sqlite3 module - version 2.6.0 supported
 
 `$ python3 -c "import sqlite3; print(sqlite3.version)"`
 
-**Install sqlite3 module as required**
+Install sqlite3 module as required
 
 `$ python3 -c pip install sqlite3`
 
-**Download SILTA from GitHub main branch**
+Download SILTA from GitHub main branch
 
 `$ wget https://github.com/muonato/silta/archive/refs/heads/main.zip`
 
-**Extract SILTA zip file**
+Extract SILTA zip file
 
 `$ unzip main.zip`
 
-**Change working directory**
+Change working directory
 
 `$ cd silta-main`
 
-**Set file permissions to executable**
+Set file permissions to executable
 
 `$ chmod u+x app.py`
 
-**Launch SILTA application file**
+Launch SILTA application file
 ```
 $ ./app.py
                 SILTA v1.0 Copyright 2022 -muonato-
@@ -39,23 +39,23 @@ Socketserver 127.0.0.1:8000
 
 ### Windows
 
-**Download and install python**
+Download and install python
 
 https://www.python.org/downloads/windows/
 
-**Download SILTA from GitHub main branch**
+Download SILTA from GitHub main branch
 
 `PS> wget https://github.com/muonato/silta/archive/refs/heads/main.zip -Outfile main.zip`
 
-**Extract SILTA zip file**
+Extract SILTA zip file
 
 `PS> Expand-Archive -Path ".\main.zip" -DestinationPath ".\"`
 
-**Change working directory**
+Change working directory
 
 `PS> cd silta-main`
 
-**Launch SILTA application file**
+Launch SILTA application file
 
 ```
 PS> python.exe app.py
