@@ -2,7 +2,7 @@ Getting started
 ### Linux
 * Install python using Linux package manager
 
-`$ yum install python3`
+- `$ yum install python3`
 
 * Verify sqlite3 module
 
