@@ -8,27 +8,27 @@ Getting started
 
 - `$ python3 -c "import sqlite3; print(sqlite3.version)"`
 
-* Install sqlite3 module as required
+3. Install sqlite3 module as required
 
-`$ python3 -c pip install sqlite3`
+- `$ python3 -c pip install sqlite3`
 
-* Download SILTA from GitHub main branch
+4. Download SILTA from GitHub main branch
 
-`$ wget https://github.com/muonato/silta/archive/refs/heads/main.zip`
+- `$ wget https://github.com/muonato/silta/archive/refs/heads/main.zip`
 
-* Extract SILTA zip file
+5. Extract SILTA zip file
 
-`$ unzip main.zip`
+- `$ unzip main.zip`
 
-* Change working directory
+6. Change working directory
 
-`$ cd silta-main`
+- `$ cd silta-main`
 
-Set file permissions to executable
+7. Set file permissions to executable
 
-`$ chmod u+x app.py`
+- `$ chmod u+x app.py`
 
-Launch SILTA application file
+8. Launch SILTA application file
 ```
 $ ./app.py
                 SILTA v1.0 Copyright 2022 -muonato-
@@ -39,23 +39,23 @@ Socketserver 127.0.0.1:8000
 
 ### Windows
 
-Download and install python
+1. Download and install python
 
-https://www.python.org/downloads/windows/
+- https://www.python.org/downloads/windows/
 
-Download SILTA from GitHub main branch
+2. Download SILTA from GitHub main branch
 
-`PS> wget https://github.com/muonato/silta/archive/refs/heads/main.zip -Outfile main.zip`
+- `PS> wget https://github.com/muonato/silta/archive/refs/heads/main.zip -Outfile main.zip`
 
-Extract SILTA zip file
+3. Extract SILTA zip file
 
-`PS> Expand-Archive -Path ".\main.zip" -DestinationPath ".\"`
+- `PS> Expand-Archive -Path ".\main.zip" -DestinationPath ".\"`
 
-Change working directory
+4. Change working directory
 
-`PS> cd silta-main`
+- `PS> cd silta-main`
 
-Launch SILTA application file
+5. Launch SILTA application file
 
 ```
 PS> python.exe app.py
