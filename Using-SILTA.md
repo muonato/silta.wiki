@@ -2,37 +2,37 @@
 > [!NOTE]
 > Tasks appear listed below the toolbar
 
-**a)** Select 'New task' on the toolbar (+)
+**Select 'New task' on the toolbar (+)**
 
 ![silta-2](https://github.com/muonato/silta/assets/43796235/c7999dda-d342-4a1a-9823-b08f4fe4cde6)
 
-**b)** Select the task to edit
+**Select the task to edit**
 
 ![silta-3](https://github.com/muonato/silta/assets/43796235/e2bed23e-1c0e-4c74-b59c-163973f61366)
 
-**c)** Maximize view to display the properties
+**Maximize view to display the properties**
 
 ![silta-4](https://github.com/muonato/silta/assets/43796235/29815bd7-7a86-4b76-8caa-4bd607e46b64)
 
-**d)** Write down task name and select 'Save'
+**Write down task name and select 'Save'**
 
 ![silta-5](https://github.com/muonato/silta/assets/43796235/1d618a32-58d8-4beb-bf49-4fa62dfa70f3)
 
-**e)** Select 'SILTA' to display your tasklist in the 'Home' view
+**Select 'SILTA' to display your tasklist in the 'Home' view**
 
 ![silta-6](https://github.com/muonato/silta/assets/43796235/785b3801-a35c-4efc-85db-f10674aad7c2)
 
-**f)** Add more tasks by repeating steps a) to d) on the toolbar as required
+**Add more tasks by repeating steps a) to d) on the toolbar as required**
 
 ![silta-7](https://github.com/muonato/silta/assets/43796235/e5a382d2-ae16-4247-8047-7494c412abc3)
 
-### 2.2 Attributes
+### Attributes
 > [!NOTE]
 > Tasks may be given specific attributes to describe each in more detail
 
-**a)** Select task to edit and maximize view to display the properties as described in 2.1
+**Select task to edit and maximize view to display the properties as described in 2.1**
 
-**b)** Select 'New attribute' on the task toolbar
+**Select 'New attribute' on the task toolbar**
 
 ![silta-8](https://github.com/muonato/silta/assets/43796235/171432a3-9689-48b5-a056-62c83ac43346)
 
