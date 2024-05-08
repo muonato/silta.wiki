@@ -6,7 +6,7 @@
 
 ![task-1](https://github.com/muonato/silta/assets/43796235/d887d830-4bfc-43a9-92e4-e31055e1c2e2)
 
-* Select the task to edit
+* Select the new task to edit
 
 ![task-2](https://github.com/muonato/silta/assets/43796235/03310cb3-9e1b-497a-a85e-48828bd4fb02)
 
@@ -44,13 +44,13 @@
 
 ### New Template
 > [!NOTE]
-> Templates may be used as reusable or predefined tasks
+> Templates may be used as predefined processes or task lists
 
 * Select 'New template' on the main toolbar
 
 ![template-1](https://github.com/muonato/silta/assets/43796235/dfc9fe85-cd6d-4174-a3e1-de6595dca13e)
 
-* Select template to modify
+* Select the new template to modify
 
 ![template-2](https://github.com/muonato/silta/assets/43796235/cd8de604-a6b8-465e-8222-b5efdf1696de)
 
