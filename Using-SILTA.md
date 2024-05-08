@@ -82,5 +82,6 @@
 
 ![task-7](https://github.com/muonato/silta/assets/43796235/eea5c699-f801-4488-8399-7fe2e7aced54)
 
+* You are returned to home view
 
 Previous "[Getting Started](Getting-started)"
