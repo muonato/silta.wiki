@@ -2,21 +2,22 @@
 > [!NOTE]
 > Task management begins with a task
 
-* Select 'New task' on the toolbar
+* Select 'New task' on the main toolbar
 
-![task-1](https://github.com/muonato/silta/assets/43796235/a43ea84c-73f2-450d-9d69-aedef064c70e)
+![task-1](https://github.com/muonato/silta/assets/43796235/d887d830-4bfc-43a9-92e4-e31055e1c2e2)
 
 * Select the task to edit
 
-![task-2](https://github.com/muonato/silta/assets/43796235/3c73db3e-22a3-4baf-aa02-5bdbfa37b923)
+![task-2](https://github.com/muonato/silta/assets/43796235/03310cb3-9e1b-497a-a85e-48828bd4fb02)
 
 * Input task name and select 'Save'
 
-![task-4](https://github.com/muonato/silta/assets/43796235/9d88962d-53df-4c15-837a-b3a780c3c95e)
+![task-3](https://github.com/muonato/silta/assets/43796235/b7781268-3af3-4ba1-bf4b-21fbbffaed7f)
 
 * Task name changed
 
-![task-7](https://github.com/muonato/silta/assets/43796235/97eb0c2f-073a-4e98-9d1a-0776eeed1c6a)
+![task-4](https://github.com/muonato/silta/assets/43796235/028227e9-9ed0-4856-bd8d-64b8656000ec)
+
 
 ### New Attribute
 > [!NOTE]
@@ -24,7 +25,8 @@
 
 * Select the task to edit
 
-![attribute-1](https://github.com/muonato/silta/assets/43796235/700a4f6a-0790-4b5f-9fb5-3f3410082378)
+![attribute-1](https://github.com/muonato/silta/assets/43796235/fcae50d4-02ba-40b9-8ac4-007505e76223)
+
 
 * Select 'New attribute' on the task toolbar
 
