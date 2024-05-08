@@ -23,30 +23,25 @@
 > [!NOTE]
 > Attributes describe a task in more detail
 
-* Select the task to edit
+* Select 'New attribute' on the task toolbar
 
 ![attribute-1](https://github.com/muonato/silta/assets/43796235/fcae50d4-02ba-40b9-8ac4-007505e76223)
 
-
-* Select 'New attribute' on the task toolbar
-
-![attribute-2](https://github.com/muonato/silta/assets/43796235/b064a7a5-7b3e-4ba9-b538-85b381a9e3c7)
-
 * Select attribute type 'Text' from the pull-down menu
 
-![attribute-3](https://github.com/muonato/silta/assets/43796235/b43ecf92-c474-4fdc-9f07-c29f7ff06872)
+![attribute-2](https://github.com/muonato/silta/assets/43796235/2d1f64ca-f12d-4388-9acd-16401dd13337)
 
 * Input attribute name and select 'Save'
 
-![attribute-4](https://github.com/muonato/silta/assets/43796235/37b334cd-4333-469e-a074-218fa6ad029e)
+![attribute-3](https://github.com/muonato/silta/assets/43796235/2225e1de-5890-49fa-ae45-4d26f3f0f907)
 
 * Input attribute text and select 'Save'
 
-![attribute-5](https://github.com/muonato/silta/assets/43796235/3143f9e1-e71b-4bf0-bb87-6f549f3540ac)
+![attribute-4](https://github.com/muonato/silta/assets/43796235/19e4e3b4-d5e6-40d5-a305-24db5a1ff66b)
 
 * Attribute is updated on the task
 
-![attribute-6](https://github.com/muonato/silta/assets/43796235/f6150e26-b1c6-45e7-b748-7f7fdb1cbde8)
+![attribute-5](https://github.com/muonato/silta/assets/43796235/f7aed3f8-6e04-4f50-bcce-c9f64769e918)
 
 ### New Template
 > [!NOTE]
