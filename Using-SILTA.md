@@ -16,8 +16,7 @@
 
 * Select SILTA home in top-left corner or (<) to return
 
-![task-5](https://github.com/muonato/silta/assets/43796235/416a9932-c505-4290-9a97-66c34bbc7fd9)
-
+![task-7](https://github.com/muonato/silta/assets/43796235/97eb0c2f-073a-4e98-9d1a-0776eeed1c6a)
 
 ### Attribute
 > [!NOTE]
