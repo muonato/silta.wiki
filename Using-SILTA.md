@@ -67,6 +67,8 @@
 ![template-5](https://github.com/muonato/silta/assets/43796235/e57c09f1-c59d-44ef-a119-1e77773d638a)
 
 ### Delete Task
+> [!WARNING]
+> All linked sub-tasks will be deleted
 
 * Select the task to delete
 
@@ -76,7 +78,7 @@
 
 ![task-6](https://github.com/muonato/silta/assets/43796235/4fcf244b-05a0-4a02-a52d-ba7abb4a9504)
 
-* Select 'OK' to confirm - linked tasks with attributes are deleted
+* Select 'OK' to confirm
 
 ![task-7](https://github.com/muonato/silta/assets/43796235/eea5c699-f801-4488-8399-7fe2e7aced54)
 
