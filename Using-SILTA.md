@@ -8,7 +8,7 @@
 
 * Select the new task to edit
 
-![task-2](https://github.com/muonato/silta/assets/43796235/03310cb3-9e1b-497a-a85e-48828bd4fb02)
+![task-2](https://github.com/muonato/silta/assets/43796235/566b6207-9f5c-4a34-a397-738ead0dc292)
 
 * Input task name and select 'Save'
 
