@@ -12,12 +12,11 @@
 
 * Input task name and select 'Save'
 
-![task-3](https://github.com/muonato/silta/assets/43796235/b7781268-3af3-4ba1-bf4b-21fbbffaed7f)
+![task-3](https://github.com/muonato/silta/assets/43796235/360c33c0-46cf-4274-9b1f-663731271868)
 
 * Task name changed
 
-![task-4](https://github.com/muonato/silta/assets/43796235/028227e9-9ed0-4856-bd8d-64b8656000ec)
-
+![task-4](https://github.com/muonato/silta/assets/43796235/8c49a3ac-5beb-4fcd-8ad2-2a39421bb93e)
 
 ### New Attribute
 > [!NOTE]
