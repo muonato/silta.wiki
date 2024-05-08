@@ -102,4 +102,8 @@
 
 ![attribute-7](https://github.com/muonato/silta/assets/43796235/b40744a4-1ba5-4c11-916e-05172131dbb0)
 
+* Attribute deleted on task
+
+![attribute-8](https://github.com/muonato/silta/assets/43796235/c40b12e4-8add-44d5-aa7c-63cbafd2ab87)
+
 Previous "[Getting Started](Getting-started)"
