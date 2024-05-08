@@ -1,4 +1,4 @@
-### Task
+### New Task
 > [!NOTE]
 > Task management begins with a task
 
@@ -18,7 +18,7 @@
 
 ![task-7](https://github.com/muonato/silta/assets/43796235/97eb0c2f-073a-4e98-9d1a-0776eeed1c6a)
 
-### Attribute
+### New Attribute
 > [!NOTE]
 > Attributes describe a task in more detail
 
@@ -46,7 +46,7 @@
 
 ![attribute-6](https://github.com/muonato/silta/assets/43796235/f6150e26-b1c6-45e7-b748-7f7fdb1cbde8)
 
-### Template
+### New Template
 > [!NOTE]
 > Templates may be used as reusable or predefined tasks
 
