@@ -90,6 +90,13 @@
 > [!WARNING]
 > Attribute name and value will be deleted - UNRECOVERABLE
 
+* Select the task to edit
+
+![task-5](https://github.com/muonato/silta/assets/43796235/2dd012be-4970-4ec7-aa03-623ffaccf5e9)
+
+* Select 'Delete' on the attribute
+
+![attribute-6](https://github.com/muonato/silta/assets/43796235/0240a548-7932-4a5f-95a1-0e35a9aaee48)
 
 
 Previous "[Getting Started](Getting-started)"
