@@ -44,7 +44,7 @@
 
 ### New Template
 > [!NOTE]
-> Templates may be used as predefined processes or task lists
+> Templates may be used as predefined task lists or processes
 
 * Select 'New template' on the main toolbar
 
