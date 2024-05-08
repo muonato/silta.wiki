@@ -2,7 +2,7 @@
 > [!NOTE]
 > Task management begins with a task
 
-* Select 'New task' on the toolbar (+)
+* Select 'New task' on the toolbar
 
 ![task-1](https://github.com/muonato/silta/assets/43796235/a43ea84c-73f2-450d-9d69-aedef064c70e)
 
