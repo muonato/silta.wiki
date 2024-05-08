@@ -98,5 +98,8 @@
 
 ![attribute-6](https://github.com/muonato/silta/assets/43796235/0240a548-7932-4a5f-95a1-0e35a9aaee48)
 
+* Select 'OK' to confirm
+
+![attribute-7](https://github.com/muonato/silta/assets/43796235/b40744a4-1ba5-4c11-916e-05172131dbb0)
 
 Previous "[Getting Started](Getting-started)"
