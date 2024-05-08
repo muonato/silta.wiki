@@ -56,7 +56,7 @@
 
 * Select the new template to modify
 
-![template-2](https://github.com/muonato/silta/assets/43796235/cd8de604-a6b8-465e-8222-b5efdf1696de)
+![template-2](https://github.com/muonato/silta/assets/43796235/512c278e-3d4e-48db-9aea-5624a095b5fa)
 
 * Input task name and select 'Save'
 
