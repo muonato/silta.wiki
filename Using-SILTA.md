@@ -14,7 +14,7 @@
 
 ![task-4](https://github.com/muonato/silta/assets/43796235/9d88962d-53df-4c15-837a-b3a780c3c95e)
 
-* Select SILTA home in top-left corner or (<) to return
+* Task name changed
 
 ![task-7](https://github.com/muonato/silta/assets/43796235/97eb0c2f-073a-4e98-9d1a-0776eeed1c6a)
 
