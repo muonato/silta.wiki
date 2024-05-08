@@ -28,11 +28,11 @@
 
 * Select 'New attribute' on the task toolbar
 
-![attribute-1](https://github.com/muonato/silta/assets/43796235/be363c25-9802-4dbe-875c-51d5614b4ad0)
+![attribute-1](https://github.com/muonato/silta/assets/43796235/c5fc7a14-e319-4b2d-b3ef-98bd1ab2f3e4)
 
 * Select attribute type 'Text' from the pull-down menu
 
-![attribute-2](https://github.com/muonato/silta/assets/43796235/94dbb40b-ae4c-4e69-9df8-50ecd69ac846)
+![attribute-2](https://github.com/muonato/silta/assets/43796235/a8bb7412-62d6-4b8b-acae-36e066aa4e91)
 
 * Input attribute name and select 'Save'
 
