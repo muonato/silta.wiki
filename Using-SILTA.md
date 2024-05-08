@@ -84,7 +84,8 @@
 
 * You are returned to home view
 
-![task-8](https://github.com/muonato/silta/assets/43796235/a5309da1-2f8f-45ad-875b-6a0c36dbca43)
+![task-8](https://github.com/muonato/silta/assets/43796235/bbe2a244-c5f1-4f21-8511-e950e62cc16b)
+
 
 ### Delete Attribute
 > [!WARNING]
