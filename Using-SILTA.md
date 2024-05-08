@@ -1,6 +1,6 @@
 ### Task
 > [!NOTE]
-> Task management begins with the task
+> Task management begins with a task
 
 * Select 'New task' on the toolbar (+)
 
@@ -21,7 +21,7 @@
 
 ### Attribute
 > [!NOTE]
-> Attributes describe tasks in more detail
+> Attributes describe a task in more detail
 
 * Select the task to edit
 
