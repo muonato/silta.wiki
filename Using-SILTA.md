@@ -36,15 +36,15 @@
 
 * Input attribute name and select 'Save'
 
-![attribute-3](https://github.com/muonato/silta/assets/43796235/f8b7afe1-63eb-4e80-87a8-9d776cfba33e)
+![attribute-3](https://github.com/muonato/silta/assets/43796235/e07c3d13-0bee-4b57-875e-d16d7ddbdf96)
 
 * Input attribute text and select 'Save'
 
-![attribute-4](https://github.com/muonato/silta/assets/43796235/23874a72-b68d-473d-ba67-8a5f3b9a2443)
+![attribute-4](https://github.com/muonato/silta/assets/43796235/a415db5e-6389-47af-9520-e222324f41f1)
 
 * Attribute is updated on the task
 
-![attribute-5](https://github.com/muonato/silta/assets/43796235/e1495555-8f21-48e9-bd9d-7bc3be565d61)
+![attribute-5](https://github.com/muonato/silta/assets/43796235/897ceebc-80c7-46f9-9728-83e42a4f6301)
 
 ### New Template
 > [!NOTE]
