@@ -46,5 +46,16 @@
 
 ![attribute-6](https://github.com/muonato/silta/assets/43796235/f6150e26-b1c6-45e7-b748-7f7fdb1cbde8)
 
+### Template
+> [!NOTE]
+> Templates may be used as reusable or predefined tasks
+
+* Select 'New template' in the main toolbar
+
+![template-1](https://github.com/muonato/silta/assets/43796235/6fa01d18-9107-4b81-b33a-6cb9cae7f39e)
+
+* Select template to modify
+
+
 
 Previous "[Getting Started](Getting-started)"
