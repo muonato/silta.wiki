@@ -1,4 +1,4 @@
-### New Task
+## New Task
 > [!NOTE]
 > Task management begins with a task
 
@@ -57,5 +57,28 @@
 * Input task name and select 'Save'
 
 ![template-3](https://github.com/muonato/silta/assets/43796235/24151b5d-17aa-4fd7-8fb4-f587cf2ea62b)
+
+* Task name changed
+
+![template-4](https://github.com/muonato/silta/assets/43796235/3d978857-957a-4efe-b7e6-20692ea19b6d)
+
+* Add new task to template
+
+![template-5](https://github.com/muonato/silta/assets/43796235/e57c09f1-c59d-44ef-a119-1e77773d638a)
+
+### Delete Task
+
+* Select the task to delete
+
+![task-5](https://github.com/muonato/silta/assets/43796235/2dd012be-4970-4ec7-aa03-623ffaccf5e9)
+
+* Select 'Delete task'
+
+![task-6](https://github.com/muonato/silta/assets/43796235/4fcf244b-05a0-4a02-a52d-ba7abb4a9504)
+
+* Select 'OK' to confirm - linked tasks with attributes are deleted
+
+![task-7](https://github.com/muonato/silta/assets/43796235/eea5c699-f801-4488-8399-7fe2e7aced54)
+
 
 Previous "[Getting Started](Getting-started)"
