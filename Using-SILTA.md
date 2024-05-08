@@ -48,11 +48,14 @@
 
 * Select 'New template' on the main toolbar
 
-![template-1](https://github.com/muonato/silta/assets/43796235/6fa01d18-9107-4b81-b33a-6cb9cae7f39e)
+![template-1](https://github.com/muonato/silta/assets/43796235/dfc9fe85-cd6d-4174-a3e1-de6595dca13e)
 
 * Select template to modify
 
-![template-2](https://github.com/muonato/silta/assets/43796235/b855dc83-394d-4866-9d20-10cd531c8efd)
+![template-2](https://github.com/muonato/silta/assets/43796235/cd8de604-a6b8-465e-8222-b5efdf1696de)
 
+* Input task name and select 'Save'
+
+![template-3](https://github.com/muonato/silta/assets/43796235/24151b5d-17aa-4fd7-8fb4-f587cf2ea62b)
 
 Previous "[Getting Started](Getting-started)"
