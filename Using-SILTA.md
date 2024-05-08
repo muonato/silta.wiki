@@ -56,6 +56,7 @@
 
 * Select template to modify
 
+![template-2](https://github.com/muonato/silta/assets/43796235/b855dc83-394d-4866-9d20-10cd531c8efd)
 
 
 Previous "[Getting Started](Getting-started)"
