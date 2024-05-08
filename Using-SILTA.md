@@ -68,7 +68,7 @@
 
 ### Delete Task
 > [!WARNING]
-> All linked sub-tasks will be deleted
+> All linked sub-tasks and attributes will be deleted - UNRECOVERABLE
 
 * Select the task to delete
 
@@ -83,5 +83,13 @@
 ![task-7](https://github.com/muonato/silta/assets/43796235/eea5c699-f801-4488-8399-7fe2e7aced54)
 
 * You are returned to home view
+
+![task-8](https://github.com/muonato/silta/assets/43796235/a5309da1-2f8f-45ad-875b-6a0c36dbca43)
+
+### Delete Attribute
+> [!WARNING]
+> Attribute name and value will be deleted - UNRECOVERABLE
+
+
 
 Previous "[Getting Started](Getting-started)"
