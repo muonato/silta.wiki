@@ -26,7 +26,7 @@
 
 ![attribute-1](https://github.com/muonato/silta/assets/43796235/700a4f6a-0790-4b5f-9fb5-3f3410082378)
 
-* Select 'New attribute' in the task toolbar
+* Select 'New attribute' on the task toolbar
 
 ![attribute-2](https://github.com/muonato/silta/assets/43796235/b064a7a5-7b3e-4ba9-b538-85b381a9e3c7)
 
@@ -50,7 +50,7 @@
 > [!NOTE]
 > Templates may be used as reusable or predefined tasks
 
-* Select 'New template' in the main toolbar
+* Select 'New template' on the main toolbar
 
 ![template-1](https://github.com/muonato/silta/assets/43796235/6fa01d18-9107-4b81-b33a-6cb9cae7f39e)
 
