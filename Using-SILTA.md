@@ -22,6 +22,10 @@
 > [!NOTE]
 > Attributes describe a task in more detail
 
+* Select the task to edit
+
+![task-5](https://github.com/muonato/silta/assets/43796235/2dd012be-4970-4ec7-aa03-623ffaccf5e9)
+
 * Select 'New attribute' on the task toolbar
 
 ![attribute-1](https://github.com/muonato/silta/assets/43796235/be363c25-9802-4dbe-875c-51d5614b4ad0)
