@@ -38,7 +38,7 @@
 
 ![attribute-3](https://github.com/muonato/silta/assets/43796235/e07c3d13-0bee-4b57-875e-d16d7ddbdf96)
 
-* Input attribute text and select 'Save'
+* Input attribute content and select 'Save'
 
 ![attribute-4](https://github.com/muonato/silta/assets/43796235/a415db5e-6389-47af-9520-e222324f41f1)
 
@@ -93,7 +93,7 @@
 
 ### Delete Attribute
 > [!WARNING]
-> Attribute name and value will be deleted - UNRECOVERABLE
+> Attribute name and content will be deleted - UNRECOVERABLE
 
 * Select the task to edit
 
