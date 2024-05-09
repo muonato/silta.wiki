@@ -88,6 +88,15 @@
 
 * Return to `SILTA` home view and select 'New task'
 
+![template-10](https://github.com/muonato/silta/assets/43796235/f42b9c41-a316-4ff0-9155-96fffd7cb0cc)
+
+* Select the new task to edit and save
+
+![template-11](https://github.com/muonato/silta/assets/43796235/81f628e6-b0cc-41d1-b202-5fc3c3a4023a)
+
+* List templates
+
+![template-12](https://github.com/muonato/silta/assets/43796235/c6afcd86-6c1f-4de9-9211-0586e934f6d7)
 
 
 ### Delete Task
