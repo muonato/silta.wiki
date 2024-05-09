@@ -48,7 +48,7 @@
 
 ### New Template
 > [!NOTE]
-> Templates may be used as predefined task lists or processes
+> Templates may be used as predefined task lists
 
 * Select 'New template' on the main toolbar
 
@@ -69,6 +69,14 @@
 * Add new task to template
 
 ![template-5](https://github.com/muonato/silta/assets/43796235/e57c09f1-c59d-44ef-a119-1e77773d638a)
+
+* Select the new task to edit
+
+![template-6](https://github.com/muonato/silta/assets/43796235/5aab66c1-df6a-41f7-84c2-7d2ea9898591)
+
+* Input task name and select 'Save'
+
+![template-7](https://github.com/muonato/silta/assets/43796235/a275d777-1c02-4f66-9048-6ffd6a321b8a)
 
 ### Delete Task
 > [!WARNING]
