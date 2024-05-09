@@ -86,11 +86,11 @@
 
 ![template-9](https://github.com/muonato/silta/assets/43796235/c81434fd-ac27-4a7c-862f-95488498cf35)
 
-* Return to `SILTA` home view and select 'New task'
+* Return to **`SILTA`** home view and select 'New task'
 
 ![template-10](https://github.com/muonato/silta/assets/43796235/f42b9c41-a316-4ff0-9155-96fffd7cb0cc)
 
-* Select the new task to edit and save
+* Select the new task to edit name and save
 
 ![template-11](https://github.com/muonato/silta/assets/43796235/81f628e6-b0cc-41d1-b202-5fc3c3a4023a)
 
@@ -98,6 +98,9 @@
 
 ![template-12](https://github.com/muonato/silta/assets/43796235/c6afcd86-6c1f-4de9-9211-0586e934f6d7)
 
+* Select template
+
+![template-13](https://github.com/muonato/silta/assets/43796235/cbb232c7-0232-4294-b684-76ba917d9075)
 
 ### Delete Task
 > [!WARNING]
