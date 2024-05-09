@@ -86,6 +86,10 @@
 
 ![template-9](https://github.com/muonato/silta/assets/43796235/c81434fd-ac27-4a7c-862f-95488498cf35)
 
+* Return to `SILTA` home view and select 'New task'
+
+
+
 ### Delete Task
 > [!WARNING]
 > All linked sub-tasks and attributes will be deleted - UNRECOVERABLE
