@@ -98,9 +98,14 @@
 
 ![template-12](https://github.com/muonato/silta/assets/43796235/c6afcd86-6c1f-4de9-9211-0586e934f6d7)
 
-* Select template
+* Select template to append
 
 ![template-13](https://github.com/muonato/silta/assets/43796235/cbb232c7-0232-4294-b684-76ba917d9075)
+
+* Template appended
+
+![template-14](https://github.com/muonato/silta/assets/43796235/7af3b774-aa41-43b1-b8b4-9d8f716d5e07)
+
 
 ### Delete Task
 > [!WARNING]
