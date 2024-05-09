@@ -86,7 +86,11 @@
 
 ![template-9](https://github.com/muonato/silta/assets/43796235/c81434fd-ac27-4a7c-862f-95488498cf35)
 
-* Return to **`SILTA`** home view and select 'New task'
+### Append Template
+> [!NOTE]
+> Templates may be reused in repeating tasks
+
+* Select 'New task' in the main toolbar
 
 ![template-10](https://github.com/muonato/silta/assets/43796235/f42b9c41-a316-4ff0-9155-96fffd7cb0cc)
 
@@ -105,7 +109,6 @@
 * Template appended
 
 ![template-14](https://github.com/muonato/silta/assets/43796235/7af3b774-aa41-43b1-b8b4-9d8f716d5e07)
-
 
 ### Delete Task
 > [!WARNING]
