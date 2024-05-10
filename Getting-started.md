@@ -4,15 +4,17 @@ Getting started
 1. Install python using Linux package manager
    - `$ yum install python3`
 > [!TIP]
-> Helpful advice for doing things better or more easily.
-   - Verify sqlite3   
-     - Verify sqlite3 module
+> SILTA requires SQLite module for Python
+<details>
+<summary>Install SQLite</summary>
 
 - `$ python3 -c "import sqlite3; print(sqlite3.version)"`
 
 Install sqlite3 module as required
 
 - `$ python3 -c pip install sqlite3`
+
+</details>
 
 4. Download SILTA from GitHub main branch
 
