@@ -3,10 +3,9 @@ Getting started
 
 1. Install python using Linux package manager
    - `$ yum install python3`
-> [!TIP]
-> SILTA requires SQLite module for Python
-<details>
-<summary>Install SQLite</summary>
+
+   - SQLite required
+   <summary>Install SQLite</summary>
 
 - `$ python3 -c "import sqlite3; print(sqlite3.version)"`
 
