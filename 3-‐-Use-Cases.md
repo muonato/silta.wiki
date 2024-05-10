@@ -21,3 +21,7 @@ Select task to edit under category
 Select 'New attribute' on task toolbar
 
 ![usecases-4](https://github.com/muonato/silta/assets/43796235/b5ba709f-eca6-4ce0-bd52-eb324c778bc9)
+
+Select attribute type 'Link' from pull-down menu
+
+![usecases-5](https://github.com/muonato/silta/assets/43796235/29964a84-198a-4839-b55e-042d5dd4cf9c)
