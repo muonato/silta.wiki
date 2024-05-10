@@ -111,7 +111,7 @@
 ![template-14](https://github.com/muonato/silta/assets/43796235/7af3b774-aa41-43b1-b8b4-9d8f716d5e07)
 
 ### Delete Task
-> [!WARNING]
+> [!CAUTION]
 > All linked sub-tasks and attributes will be deleted - UNRECOVERABLE
 
 * Select the task to delete
@@ -132,7 +132,7 @@
 
 
 ### Delete Attribute
-> [!WARNING]
+> [!CAUTION]
 > Attribute name and content will be deleted - UNRECOVERABLE
 
 * Select the task to edit
