@@ -18,3 +18,5 @@
 [Delete Task](2-%E2%80%90-Using-SILTA#delete-task)
 
 [Delete Attribute](2-%E2%80%90-Using-SILTA#delete-attribute)
+
+## [3 - Use cases](3-%E2%80%90-Use-Cases)
