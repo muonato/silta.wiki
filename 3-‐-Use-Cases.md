@@ -30,3 +30,6 @@ Input attribute name and select 'Save'
 
 ![usecases-6](https://github.com/muonato/silta/assets/43796235/e78e20cb-5a3f-4bae-aaa5-1bbc118ad95b)
 
+Input attribute content and select 'Save'
+
+![usecases-7](https://github.com/muonato/silta/assets/43796235/71626650-88be-486d-ae10-9ce4a0aaafe5)
