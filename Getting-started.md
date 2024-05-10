@@ -12,19 +12,19 @@ Getting started
 
 4. Download SILTA from GitHub main branch
 
-- `$ wget https://github.com/muonato/silta/archive/refs/heads/main.zip`
+   - `$ wget https://github.com/muonato/silta/archive/refs/heads/main.zip`
 
 5. Extract SILTA zip file
 
-- `$ unzip main.zip`
+   - `$ unzip main.zip`
 
 6. Change working directory
 
-- `$ cd silta-main`
+   - `$ cd silta-main`
 
 7. Set file permissions to executable
 
-- `$ chmod u+x app.py`
+   - `$ chmod u+x app.py`
 
 8. Launch SILTA application file
 ```
