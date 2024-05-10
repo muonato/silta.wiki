@@ -38,19 +38,19 @@ Socketserver 127.0.0.1:8000
 
 1. Download and install python
 
-- https://www.python.org/downloads/windows/
+   - https://www.python.org/downloads/windows/
 
 2. Download SILTA from GitHub main branch
 
-- `PS> wget https://github.com/muonato/silta/archive/refs/heads/main.zip -Outfile main.zip`
+   - `PS> wget https://github.com/muonato/silta/archive/refs/heads/main.zip -Outfile main.zip`
 
 3. Extract SILTA zip file
 
-- `PS> Expand-Archive -Path ".\main.zip" -DestinationPath ".\"`
+   - `PS> Expand-Archive -Path ".\main.zip" -DestinationPath ".\"`
 
 4. Change working directory
 
-- `PS> cd silta-main`
+   - `PS> cd silta-main`
 
 5. Launch SILTA application file
 
