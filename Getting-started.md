@@ -3,6 +3,7 @@ Getting started
 
 1. Install python using Linux package manager
    - `$ yum install python3`
+   - Verify sqlite3   
      - Verify sqlite3 module
 
 - `$ python3 -c "import sqlite3; print(sqlite3.version)"`
