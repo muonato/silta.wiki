@@ -48,7 +48,7 @@
 
 ### New Template
 > [!NOTE]
-> Templates may be used as predefined task lists
+> Repeating tasks may be defined as templates
 
 * Select 'New template' on the main toolbar
 
@@ -82,13 +82,13 @@
 
 ![template-8](https://github.com/muonato/silta/assets/43796235/22d4167a-a2b2-427a-ae8f-cdb97ee9af9f)
 
-*  Return to template and save tasks
+*  Return to template and add tasks
 
 ![template-9](https://github.com/muonato/silta/assets/43796235/c81434fd-ac27-4a7c-862f-95488498cf35)
 
 ### Append Template
 > [!NOTE]
-> Templates may be reused in repeating tasks
+> Templates may be appended as sub-tasks
 
 * Select new task to edit
 
