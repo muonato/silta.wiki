@@ -1,6 +1,8 @@
 ## Document Index
 > [!NOTE]
-> Organizing documents into bookmark index
+> Organizing documents to dedicated database
 
-1. Start with new database
-   $ ./app.py -d cooking.db
+Start with new database
+
+* `$ ./app.py -d cooking.db`
+
