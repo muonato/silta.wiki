@@ -1,4 +1,4 @@
-### New Task
+### New task
 > [!NOTE]
 > Task management begins with a task
 
@@ -18,7 +18,7 @@ Task name changed
 
 ![task-4](https://github.com/muonato/silta/assets/43796235/8c49a3ac-5beb-4fcd-8ad2-2a39421bb93e)
 
-### New Attribute
+### New attribute
 > [!NOTE]
 > Attributes describe a task in more detail
 
@@ -46,7 +46,7 @@ Attribute is updated on the task
 
 ![attribute-5](https://github.com/muonato/silta/assets/43796235/897ceebc-80c7-46f9-9728-83e42a4f6301)
 
-### New Template
+### New template
 > [!NOTE]
 > Repeating tasks may be defined as templates
 
@@ -86,7 +86,7 @@ Task name changed
 
 ![template-9](https://github.com/muonato/silta/assets/43796235/c81434fd-ac27-4a7c-862f-95488498cf35)
 
-### Append Template
+### Append template
 > [!NOTE]
 > Templates may be appended as sub-tasks
 
@@ -110,7 +110,7 @@ Template appended
 
 ![template-14](https://github.com/muonato/silta/assets/43796235/7af3b774-aa41-43b1-b8b4-9d8f716d5e07)
 
-### Delete Task
+### Delete task
 > [!CAUTION]
 > All linked sub-tasks and attributes will be deleted - UNRECOVERABLE
 
@@ -131,7 +131,7 @@ You are returned to home view
 ![task-8](https://github.com/muonato/silta/assets/43796235/bbe2a244-c5f1-4f21-8511-e950e62cc16b)
 
 
-### Delete Attribute
+### Delete attribute
 > [!CAUTION]
 > Attribute name and content will be deleted - UNRECOVERABLE
 
