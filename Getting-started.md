@@ -69,4 +69,4 @@ Open SILTA on your web browser at default URL `http://localhost:8000`
 
 ![silta](https://github.com/muonato/silta/assets/43796235/145d4eff-b69f-402f-96ea-00b050120ce4)
 
-Next up: "[Using SILTA](Using-SILTA)"
+Next up - [Using SILTA](Using-SILTA)
