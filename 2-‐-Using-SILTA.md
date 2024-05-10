@@ -88,7 +88,7 @@ Task name changed
 
 ### Append template
 > [!NOTE]
-> Templates may be appended as sub-tasks
+> Templates may be appended to tasks
 
 Select new task to edit
 
