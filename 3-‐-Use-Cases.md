@@ -33,3 +33,7 @@ Input attribute name and select 'Save'
 Input attribute content and select 'Save'
 
 ![usecases-7](https://github.com/muonato/silta/assets/43796235/71626650-88be-486d-ae10-9ce4a0aaafe5)
+
+Select link to browse document
+
+![usecases-8](https://github.com/muonato/silta/assets/43796235/4b67dc76-8e95-451d-967c-67f3c8e1d859)
