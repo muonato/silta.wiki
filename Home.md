@@ -7,16 +7,18 @@
 
 ## [2 - Using SILTA](2-%E2%80%90-Using-SILTA)
 
-[New Task](2-%E2%80%90-Using-SILTA#new-task)
+[New task](2-%E2%80%90-Using-SILTA#new-task)
 
-[New Attribute](2-%E2%80%90-Using-SILTA#new-attribute)
+[New attribute](2-%E2%80%90-Using-SILTA#new-attribute)
 
-[New Template](2-%E2%80%90-Using-SILTA#new-template)
+[New template](2-%E2%80%90-Using-SILTA#new-template)
 
-[Append Template](2-%E2%80%90-Using-SILTA#append-template)
+[Append template](2-%E2%80%90-Using-SILTA#append-template)
 
-[Delete Task](2-%E2%80%90-Using-SILTA#delete-task)
+[Delete task](2-%E2%80%90-Using-SILTA#delete-task)
 
-[Delete Attribute](2-%E2%80%90-Using-SILTA#delete-attribute)
+[Delete attribute](2-%E2%80%90-Using-SILTA#delete-attribute)
 
 ## [3 - Use cases](3-%E2%80%90-Use-Cases)
+
+[Document Index](3-%E2%80%90-Use-Cases#document-index)
