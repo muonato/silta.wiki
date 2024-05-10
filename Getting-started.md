@@ -1,5 +1,8 @@
 Getting started
 ## Linux
+<details>
+<summary>Linux </summary>
+
 1. Install python using Linux package manager
 
 - `$ yum install python3`
@@ -36,6 +39,7 @@ Released under the terms of the GNU General Public License GPLv3
 
 Socketserver 127.0.0.1:8000
 ```
+</details>
 
 ## Windows
 
