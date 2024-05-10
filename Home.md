@@ -3,3 +3,4 @@
 ### [Windows](1-%E2%80%90-Getting-started#windows)
 ### [Running SILTA](1-%E2%80%90-Getting-started#running-silta)
 ## [2 - Using SILTA](2-%E2%80%90-Using-SILTA)
+### [New Task](2-%E2%80%90-Using-SILTA#new-task)
