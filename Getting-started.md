@@ -5,7 +5,8 @@ Getting started
    - `$ yum install python3`
 
    - SQLite required
-   <summary>Install SQLite</summary>
+
+<summary>Install SQLite</summary>
 
 - `$ python3 -c "import sqlite3; print(sqlite3.version)"`
 
