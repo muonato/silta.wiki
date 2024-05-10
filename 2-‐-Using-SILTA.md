@@ -151,4 +151,4 @@
 
 ![attribute-8](https://github.com/muonato/silta/assets/43796235/6183a35c-4d7f-4cc0-8dc7-65ae354c8d97)
 
-Previous "[Getting Started](Getting-started)"
+SILTA Wiki "[Home](wiki/)"
