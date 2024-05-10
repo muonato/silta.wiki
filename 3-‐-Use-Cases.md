@@ -37,3 +37,5 @@ Input attribute content and select 'Save'
 Select link to browse document
 
 ![usecases-8](https://github.com/muonato/silta/assets/43796235/4b67dc76-8e95-451d-967c-67f3c8e1d859)
+
+SILTA Wiki | [Home](.) |
