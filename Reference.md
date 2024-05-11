@@ -29,7 +29,7 @@ Task icon is displayed in the list view
 | Name | Icon |
 |-----:|---------------|
 |cube.png|![cube](https://github.com/muonato/silta/assets/43796235/c0a723d7-d06f-459e-b361-e882b3abda82)|               |
-|     2|               |
+|document.png|![document](https://github.com/muonato/silta/assets/43796235/341bc62d-6e40-4aff-a00e-58720d456290)|
 |     3|               |
 
 SILTA Wiki | [Home](.) |
