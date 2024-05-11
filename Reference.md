@@ -14,7 +14,8 @@ Select attribute type 'Icon' from the pull-down menu
 
 Input attribute name and select 'Save'
 
-![icons-3](https://github.com/muonato/silta/assets/43796235/014710c5-05a9-42a4-80d4-d669357ab475)
+![cube](https://github.com/muonato/silta/assets/43796235/b4c94702-ffad-4da9-81f9-b53c4b265b1c)
+
 
 **Supported icons list**
 
