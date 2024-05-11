@@ -10,6 +10,11 @@ Select attribute type 'Icon' from the pull-down menu
 
 ![icons-2](https://github.com/muonato/silta/assets/43796235/37a4807e-a529-46c1-9f43-230fb06f3872)
 
+Input attribute name and select 'Save'
+
+![icons-3](https://github.com/muonato/silta/assets/43796235/014710c5-05a9-42a4-80d4-d669357ab475)
+
+
 Copy your image file in PNG format to folder `ui/icons/`
 
 SILTA Wiki | [Home](.) |
