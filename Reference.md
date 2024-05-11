@@ -1,6 +1,7 @@
 ## Task icons
 > [!NOTE]
 > Icons provide a quick visual clue to tasks
+> Store icons to folder `ui/icons/` in PNG format
 
 Select 'New attribute' on the task toolbar
 
@@ -21,7 +22,5 @@ Input filename to attribute content and select 'Save'
 Task icon is displayed in the list view
 
 ![icons-5](https://github.com/muonato/silta/assets/43796235/3dea7073-5c4d-4bda-bb42-1ddc50729cdd)
-
-Copy your image file in PNG format to folder `ui/icons/`
 
 SILTA Wiki | [Home](.) |
