@@ -69,7 +69,8 @@ Open SILTA on your web browser at default URL `http://localhost:8000`
 
 ![silta](https://github.com/muonato/silta/assets/43796235/145d4eff-b69f-402f-96ea-00b050120ce4)
 
-> SILTA is released under the terms of the GNU General Public License version 3, https://www.gnu.org/licenses/gpl-3.0.en.html
+> SILTA is released under the terms of the GNU General Public License version 3
+> https://www.gnu.org/licenses/gpl-3.0.en.html
 >
 > SILTA icons are courtesy of Google Material Symbols @ http://fonts.google.com/icons
 > Google Material Symbols are licensed under [SIL Open Font License](https://scripts.sil.org/OFL), [Apache license](https://www.apache.org/licenses/LICENSE-2.0) and [Ubuntu Font License](https://ubuntu.com/legal/font-licence).
