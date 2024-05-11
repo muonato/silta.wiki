@@ -2,10 +2,13 @@
 > [!NOTE]
 > Icons provide a quick visual clue to tasks
 
-Select 'New attribute' on the task
+Select 'New attribute' on the task toolbar
 
 ![icons-1](https://github.com/muonato/silta/assets/43796235/fcffc89b-0255-49fe-8800-92064e3b30e7)
 
+Select attribute type 'Icon' from the pull-down menu
+
+![icons-2](https://github.com/muonato/silta/assets/43796235/37a4807e-a529-46c1-9f43-230fb06f3872)
 
 Copy your image file in PNG format to folder `ui/icons/`
 
