@@ -18,6 +18,9 @@ Input filename to attribute content and select 'Save'
 
 ![icons-4](https://github.com/muonato/silta/assets/43796235/85fdfb26-0630-4b87-987d-163fd16fd3d5)
 
+Task icon is displayed in the list view
+
+![icons-5](https://github.com/muonato/silta/assets/43796235/3dea7073-5c4d-4bda-bb42-1ddc50729cdd)
 
 Copy your image file in PNG format to folder `ui/icons/`
 
