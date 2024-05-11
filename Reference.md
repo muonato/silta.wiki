@@ -24,4 +24,7 @@ Task icon is displayed in the list view
 
 ![icons-5](https://github.com/muonato/silta/assets/43796235/3dea7073-5c4d-4bda-bb42-1ddc50729cdd)
 
+> SILTA icons are courtesy of Google Material Symbols @ http://fonts.google.com/icons
+>
+
 SILTA Wiki | [Home](.) |
