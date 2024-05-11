@@ -14,6 +14,10 @@ Input attribute name and select 'Save'
 
 ![icons-3](https://github.com/muonato/silta/assets/43796235/014710c5-05a9-42a4-80d4-d669357ab475)
 
+Input filename to attribute content and select 'Save'
+
+![icons-4](https://github.com/muonato/silta/assets/43796235/85fdfb26-0630-4b87-987d-163fd16fd3d5)
+
 
 Copy your image file in PNG format to folder `ui/icons/`
 
