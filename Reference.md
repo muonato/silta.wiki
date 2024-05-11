@@ -14,9 +14,6 @@ Select attribute type 'Icon' from the pull-down menu
 
 Input attribute name and select 'Save'
 
-![cube](https://github.com/muonato/silta/assets/43796235/b4c94702-ffad-4da9-81f9-b53c4b265b1c)
-
-
 **Supported icons list**
 
 Input filename to attribute content and select 'Save'
@@ -29,7 +26,8 @@ Task icon is displayed in the list view
 
 **Supported icons**
 
-![cube](https://github.com/muonato/silta/assets/43796235/fc85472e-c7ae-4757-8aaa-711647c9638b)
+![cube](https://github.com/muonato/silta/assets/43796235/4aea16a9-fc10-4314-8496-56b0315b57ba)
+
 
 
 SILTA Wiki | [Home](.) |
