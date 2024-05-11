@@ -22,3 +22,7 @@
 ## [3 - Use cases](3-%E2%80%90-Use-Cases)
 
 [Document Index](3-%E2%80%90-Use-Cases#document-index)
+
+## [Reference](Reference)
+
+[Document Index](3-%E2%80%90-Use-Cases#document-index)
