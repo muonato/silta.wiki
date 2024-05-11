@@ -1,0 +1,3 @@
+> SILTA is released under the terms of the [GNU General Public License version 3](https://www.gnu.org/licenses/gpl-3.0.en.html)
+>
+> SILTA icons are courtesy of [Google Material Symbols](http://fonts.google.com/icons) licensed under [SIL Open Font License](https://scripts.sil.org/OFL), [Apache license](https://www.apache.org/licenses/LICENSE-2.0) and [Ubuntu Font License](https://ubuntu.com/legal/font-licence).
