@@ -1,7 +1,7 @@
 ## Task icons
 > [!NOTE]
 > Icons provide a quick visual clue to tasks
-
+>
 > Store icons to folder `ui/icons/` in PNG format
 
 Select 'New attribute' on the task toolbar
