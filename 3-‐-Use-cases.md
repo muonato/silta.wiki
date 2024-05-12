@@ -51,5 +51,9 @@ Add new template for customer information
 
 ![customer-1](https://github.com/muonato/silta/assets/43796235/1a7b8708-7c57-44d8-8310-09f05af7a09f)
 
+Add new template for support notes
+
+![customer-2](https://github.com/muonato/silta/assets/43796235/e260b6c8-0e51-4c5d-ad14-d9195eda697c)
+
 ###
 SILTA Wiki | [Home](.) |
