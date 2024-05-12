@@ -1,9 +1,9 @@
 > [!NOTE]
-> Example screen images below may appear different in new application
+> _Example screens below may differ from latest application version_
 >
 ## Tasks
 > [!TIP]
-> Task management begins with a task
+> _Task management begins with a task_
 
 ### New task
 Select 'New task' on the main toolbar
@@ -24,7 +24,7 @@ Task name changed
 
 ### Delete task
 > [!CAUTION]
-> All linked sub-tasks and attributes will be deleted - UNRECOVERABLE
+> _All linked sub-tasks and attributes will be deleted_
 
 Select the task to delete
 
@@ -44,7 +44,7 @@ You are returned to home view
 
 ## Attributes
 > [!TIP]
-> Attributes describe a task in more detail
+> _Attributes describe a task in more detail_
 
 ### New attribute
 Select the task to edit
@@ -73,7 +73,7 @@ Attribute is updated on the task
 
 ### Delete attribute
 > [!CAUTION]
-> Attribute name and content will be deleted - UNRECOVERABLE
+> _Attribute name and content will be deleted_
 
 Select the task to edit
 
@@ -93,7 +93,7 @@ Attribute deleted on task
 
 ## Templates
 > [!TIP]
-> Repeating tasks may be defined as templates
+> _Repeating tasks may be defined as templates_
 
 ### New template
 Select 'New template' on the main toolbar
@@ -134,7 +134,7 @@ Task name changed
 
 ### Append template
 > [!TIP]
-> Tasks on appended template become sub-tasks
+> _Tasks on appended template become sub-tasks_
 
 Select new task to edit
 
