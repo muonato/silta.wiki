@@ -1,7 +1,8 @@
-### New task
+## Tasks
 > [!NOTE]
 > Task management begins with a task
 
+### New task
 Select 'New task' on the main toolbar
 
 ![task-1](https://github.com/muonato/silta/assets/43796235/d887d830-4bfc-43a9-92e4-e31055e1c2e2)
