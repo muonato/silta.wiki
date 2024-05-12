@@ -19,10 +19,11 @@ Task name changed
 
 ![task-4](https://github.com/muonato/silta/assets/43796235/8c49a3ac-5beb-4fcd-8ad2-2a39421bb93e)
 
-### New attribute
+## Attributes
 > [!NOTE]
 > Attributes describe a task in more detail
 
+### New attribute
 Select the task to edit
 
 ![task-5](https://github.com/muonato/silta/assets/43796235/2dd012be-4970-4ec7-aa03-623ffaccf5e9)
