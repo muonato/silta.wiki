@@ -1,6 +1,6 @@
 ## Startup parameters
 > [!NOTE]
-> Define startup parameters on the command line
+> _Define startup parameters on the command line_
 >
 ```
 $ ./app.py --help
@@ -24,7 +24,7 @@ optional arguments:
 ```
 ## Task icons
 > [!NOTE]
-> Icons provide a quick visual clue to tasks
+> _Icons provide a quick visual clue to tasks_
 >
 > Save icons to folder `ui/icons/` in PNG format
 
