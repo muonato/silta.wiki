@@ -7,9 +7,9 @@
 
 ## [2 - Using SILTA](2-%E2%80%90-Using-SILTA)
 
-### [Tasks](2-%E2%80%90-Using-SILTA#tasks)
+[Tasks](2-%E2%80%90-Using-SILTA#tasks)
 
-#### [New task](2-%E2%80%90-Using-SILTA#new-task)
+- [New task](2-%E2%80%90-Using-SILTA#new-task)
 
 [New attribute](2-%E2%80%90-Using-SILTA#new-attribute)
 
