@@ -65,5 +65,10 @@ Append template to ticket for customer information
 
 ![customer-4](https://github.com/muonato/silta/assets/43796235/cd9c39a5-6df8-4291-9492-6dbb18b72a85)
 
+Append templates for support notes and update status as needed
+
+![customer-5](https://github.com/muonato/silta/assets/43796235/821b8275-de2f-4301-be5d-651d8b25c47a)
+
+
 ###
 SILTA Wiki | [Home](.) |
