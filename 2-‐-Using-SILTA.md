@@ -1,3 +1,6 @@
+> [!INFO]
+> Images may
+>
 ## Tasks
 > [!NOTE]
 > Task management begins with a task
