@@ -24,7 +24,8 @@
 
 ## [3 - Use cases](3-%E2%80%90-Use-Cases)
 
-[Document Index](3-%E2%80%90-Use-Cases#document-index)
+- [Documents index](3-%E2%80%90-Use-Cases#documents-index)
+- [Product orders](3-%E2%80%90-Use-Cases#product-orders)
 
 ## [Reference](Reference)
 
