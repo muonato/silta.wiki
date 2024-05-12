@@ -25,7 +25,7 @@
 ## [3 - Use cases](3-%E2%80%90-Use-Cases)
 
 - [Documents index](3-%E2%80%90-Use-Cases#documents-index)
-- [Customer service](3-%E2%80%90-Use-Cases#customer-service)
+- [Customer support](3-%E2%80%90-Use-Cases#customer-support)
 
 ## [Reference](Reference)
 
