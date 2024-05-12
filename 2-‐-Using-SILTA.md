@@ -134,7 +134,7 @@ Task name changed
 
 ### Append template
 > [!TIP]
-> _Tasks on appended template become sub-tasks_
+> _Tasks on template become sub-tasks automatically on append_
 
 Select new task to edit
 
