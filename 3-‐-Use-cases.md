@@ -49,10 +49,7 @@ Start application with new database
 Add new template for customer information
 > See section [2 - Using SILTA - Templates](2-‐-Using-SILTA#templates)
 
-![customer-1](https://github.com/muonato/silta/assets/43796235/9faf0abd-85c7-4c49-8aac-a12612e33d52)
-
-
-
+![customer-1](https://github.com/muonato/silta/assets/43796235/1a7b8708-7c57-44d8-8310-09f05af7a09f)
 
 ###
 SILTA Wiki | [Home](.) |
