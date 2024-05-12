@@ -2,9 +2,9 @@
 > [!NOTE]
 > Organize documents to dedicated database
 
-Start with new database
+Start application with new database
 
-* `$ ./app.py -d cooking.db`
+* `$ ./app.py -d /home/user/cooking.db`
 
 Create tasks for categories
 
