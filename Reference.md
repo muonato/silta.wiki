@@ -1,6 +1,6 @@
 ## Startup parameters
 > [!NOTE]
-> Define startup parameters on the commandline
+> Define startup parameters on the command line
 >
 ```
 $ ./app.py --help
