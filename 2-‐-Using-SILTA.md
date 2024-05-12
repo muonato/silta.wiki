@@ -1,8 +1,8 @@
-> [!INFO]
-> Images may
+> [!NOTE]
+> Example screen images below may appear different in new application
 >
 ## Tasks
-> [!NOTE]
+> [!TIP]
 > Task management begins with a task
 
 ### New task
@@ -43,7 +43,7 @@ You are returned to home view
 ![task-8](https://github.com/muonato/silta/assets/43796235/bbe2a244-c5f1-4f21-8511-e950e62cc16b)
 
 ## Attributes
-> [!NOTE]
+> [!TIP]
 > Attributes describe a task in more detail
 
 ### New attribute
@@ -92,7 +92,7 @@ Attribute deleted on task
 ![attribute-8](https://github.com/muonato/silta/assets/43796235/6183a35c-4d7f-4cc0-8dc7-65ae354c8d97)
 
 ## Templates
-> [!NOTE]
+> [!TIP]
 > Repeating tasks may be defined as templates
 
 ### New template
@@ -133,7 +133,7 @@ Task name changed
 ![template-9](https://github.com/muonato/silta/assets/43796235/c81434fd-ac27-4a7c-862f-95488498cf35)
 
 ### Append template
-> [!NOTE]
+> [!TIP]
 > Tasks on appended template become sub-tasks
 
 Select new task to edit
