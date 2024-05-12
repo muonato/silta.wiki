@@ -42,6 +42,9 @@ Select link to browse document
 > [!TIP]
 > _Managing customer support tasks_
 
+Start application with new database
+
+* `$ ./app.py -d /home/user/support.db`
 
 ###
 SILTA Wiki | [Home](.) |
