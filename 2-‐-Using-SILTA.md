@@ -1,5 +1,5 @@
 > [!NOTE]
-> _Example screens below may differ from latest application version_
+> _User interface in latest application version may appear different to the examples below_
 >
 ## Tasks
 > [!TIP]
