@@ -12,13 +12,15 @@
 - [New task](2-%E2%80%90-Using-SILTA#new-task)
 - [Delete task](2-%E2%80%90-Using-SILTA#delete-task)
 
-[New attribute](2-%E2%80%90-Using-SILTA#new-attribute)
+[Attributes](2-%E2%80%90-Using-SILTA#attributes)
 
-[New template](2-%E2%80%90-Using-SILTA#new-template)
+- [New attribute](2-%E2%80%90-Using-SILTA#new-attribute)
+- [Delete attribute](2-%E2%80%90-Using-SILTA#delete-attribute)
 
-[Append template](2-%E2%80%90-Using-SILTA#append-template)
+[Templates](2-%E2%80%90-Using-SILTA#templates)
 
-[Delete attribute](2-%E2%80%90-Using-SILTA#delete-attribute)
+- [New template](2-%E2%80%90-Using-SILTA#new-template)
+- [Append template](2-%E2%80%90-Using-SILTA#append-template)
 
 ## [3 - Use cases](3-%E2%80%90-Use-Cases)
 
