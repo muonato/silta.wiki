@@ -46,10 +46,11 @@ Start application with new database
 
 * `$ ./app.py -d /home/user/support.db`
 
-Select 'New template' on the main toolbar
+Add new template for support request
 
-![customer-1](https://github.com/muonato/silta/assets/43796235/ff015e66-86de-408e-8f9b-19d01479d2e9)
+![customer-1](https://github.com/muonato/silta/assets/43796235/9faf0abd-85c7-4c49-8aac-a12612e33d52)
 
+> 2-‐-Using-SILTA#templates
 
 
 
