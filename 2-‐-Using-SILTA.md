@@ -150,7 +150,7 @@ List templates
 
 Select template to append
 
-![template-13](https://github.com/muonato/silta/assets/43796235/cbb232c7-0232-4294-b684-76ba917d9075)
+![template-13](https://github.com/muonato/silta/assets/43796235/60d8752c-479a-46e5-9df2-e4a08268f7ca)
 
 Template appended
 
