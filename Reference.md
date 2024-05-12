@@ -1,3 +1,27 @@
+## Startup parameters
+> [!NOTE]
+> Define startup parameters on the commandline
+>
+```
+$ ./app.py --help
+
+                SILTA v1.0 Copyright 2022 -muonato-
+Released under the terms of the GNU General Public License GPLv3
+
+usage: app.py [options]
+
+Simple Localized Tasks
+
+optional arguments:
+  -h, --help            show this help message and exit
+  -a ADDRESS, --address ADDRESS
+                        server ip address, default: 127.0.0.1
+  -p PORT, --port PORT  server HTTP service port, default: 8000
+  -d DATABASE, --database DATABASE
+                        sqlite database file
+  -t THEME, --theme THEME
+                        browser theme path, default: 'ui/silta'
+```
 ## Task icons
 > [!NOTE]
 > Icons provide a quick visual clue to tasks
