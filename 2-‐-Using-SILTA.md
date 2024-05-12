@@ -128,7 +128,7 @@ Task name changed
 
 ![template-8](https://github.com/muonato/silta/assets/43796235/22d4167a-a2b2-427a-ae8f-cdb97ee9af9f)
 
- Return to template and add tasks
+ Return to root template and add more tasks
 
 ![template-9](https://github.com/muonato/silta/assets/43796235/c81434fd-ac27-4a7c-862f-95488498cf35)
 
