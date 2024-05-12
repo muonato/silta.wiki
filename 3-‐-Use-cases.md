@@ -46,5 +46,9 @@ Start application with new database
 
 * `$ ./app.py -d /home/user/support.db`
 
+Add new template
+
+![customer-1](https://github.com/muonato/silta/assets/43796235/ff015e66-86de-408e-8f9b-19d01479d2e9)
+
 ###
 SILTA Wiki | [Home](.) |
