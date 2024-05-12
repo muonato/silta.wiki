@@ -112,11 +112,11 @@ Task name changed
 
 ![template-4](https://github.com/muonato/silta/assets/43796235/3d978857-957a-4efe-b7e6-20692ea19b6d)
 
-Add new task to template
+Add new sub-task to template
 
 ![template-5](https://github.com/muonato/silta/assets/43796235/e57c09f1-c59d-44ef-a119-1e77773d638a)
 
-Select the new task to edit
+Select the new sub-task to edit
 
 ![template-6](https://github.com/muonato/silta/assets/43796235/5aab66c1-df6a-41f7-84c2-7d2ea9898591)
 
