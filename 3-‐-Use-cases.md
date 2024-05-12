@@ -55,5 +55,10 @@ Add new template for support notes
 
 ![customer-2](https://github.com/muonato/silta/assets/43796235/e260b6c8-0e51-4c5d-ad14-d9195eda697c)
 
+Add customer support tickets as needed
+
+![customer-3](https://github.com/muonato/silta/assets/43796235/5cb8bfd3-c096-43d6-a6a0-a66f409f02e1)
+
+
 ###
 SILTA Wiki | [Home](.) |
