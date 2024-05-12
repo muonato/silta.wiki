@@ -1,6 +1,6 @@
 ## Document Index
-> [!NOTE]
-> Organize documents to dedicated database
+> [!TIP]
+> _Organizing documents to dedicated database_
 
 Start application with new database
 
