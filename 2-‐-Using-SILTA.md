@@ -24,7 +24,7 @@ Task name changed
 
 ### Delete task
 > [!CAUTION]
-> _All linked sub-tasks and attributes will be deleted_
+> _All sub-tasks and attributes will be deleted_
 
 Select the task to delete
 
