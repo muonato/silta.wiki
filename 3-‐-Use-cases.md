@@ -38,9 +38,10 @@ Select link to browse document
 
 ![usecases-8](https://github.com/muonato/silta/assets/43796235/4b67dc76-8e95-451d-967c-67f3c8e1d859)
 
-## Customer service
+## Customer support
 > [!TIP]
-> _Managing customer service tasks_
+> _Managing customer support tasks_
+
 
 ###
 SILTA Wiki | [Home](.) |
