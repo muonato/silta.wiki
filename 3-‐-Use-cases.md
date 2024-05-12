@@ -47,8 +47,7 @@ Start application with new database
 * `$ ./app.py -d /home/user/support.db`
 
 Add new template for customer information
-> See section [2 - Using SILTA / Templates](2-‐-Using-SILTA#templates)
->
+> See section [2 - Using SILTA - Templates](2-‐-Using-SILTA#templates)
 
 ![customer-1](https://github.com/muonato/silta/assets/43796235/9faf0abd-85c7-4c49-8aac-a12612e33d52)
 
