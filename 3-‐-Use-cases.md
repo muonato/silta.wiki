@@ -38,6 +38,9 @@ Select link to browse document
 
 ![usecases-8](https://github.com/muonato/silta/assets/43796235/4b67dc76-8e95-451d-967c-67f3c8e1d859)
 
-## Product orders
+## Customer service
+> [!TIP]
+> _Managing customer service tasks_
 
+###
 SILTA Wiki | [Home](.) |
