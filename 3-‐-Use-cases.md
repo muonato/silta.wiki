@@ -1,4 +1,4 @@
-## Documents database
+## Documents index
 > [!TIP]
 > _Organizing documents to accessible links_
 
@@ -38,6 +38,6 @@ Select link to browse document
 
 ![usecases-8](https://github.com/muonato/silta/assets/43796235/4b67dc76-8e95-451d-967c-67f3c8e1d859)
 
-## Product orders database
+## Product orders
 
 SILTA Wiki | [Home](.) |
