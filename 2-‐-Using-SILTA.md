@@ -68,6 +68,26 @@ Attribute is updated on the task
 
 ![attribute-5](https://github.com/muonato/silta/assets/43796235/897ceebc-80c7-46f9-9728-83e42a4f6301)
 
+### Delete attribute
+> [!CAUTION]
+> Attribute name and content will be deleted - UNRECOVERABLE
+
+Select the task to edit
+
+![task-5](https://github.com/muonato/silta/assets/43796235/2dd012be-4970-4ec7-aa03-623ffaccf5e9)
+
+Select 'Delete' on the attribute
+
+![attribute-6](https://github.com/muonato/silta/assets/43796235/0240a548-7932-4a5f-95a1-0e35a9aaee48)
+
+Select 'OK' to confirm
+
+![attribute-7](https://github.com/muonato/silta/assets/43796235/b40744a4-1ba5-4c11-916e-05172131dbb0)
+
+Attribute deleted on task
+
+![attribute-8](https://github.com/muonato/silta/assets/43796235/6183a35c-4d7f-4cc0-8dc7-65ae354c8d97)
+
 ## Templates
 > [!NOTE]
 > Repeating tasks may be defined as templates
@@ -132,25 +152,5 @@ Select template to append
 Template appended
 
 ![template-14](https://github.com/muonato/silta/assets/43796235/7af3b774-aa41-43b1-b8b4-9d8f716d5e07)
-
-### Delete attribute
-> [!CAUTION]
-> Attribute name and content will be deleted - UNRECOVERABLE
-
-Select the task to edit
-
-![task-5](https://github.com/muonato/silta/assets/43796235/2dd012be-4970-4ec7-aa03-623ffaccf5e9)
-
-Select 'Delete' on the attribute
-
-![attribute-6](https://github.com/muonato/silta/assets/43796235/0240a548-7932-4a5f-95a1-0e35a9aaee48)
-
-Select 'OK' to confirm
-
-![attribute-7](https://github.com/muonato/silta/assets/43796235/b40744a4-1ba5-4c11-916e-05172131dbb0)
-
-Attribute deleted on task
-
-![attribute-8](https://github.com/muonato/silta/assets/43796235/6183a35c-4d7f-4cc0-8dc7-65ae354c8d97)
 
 SILTA Wiki | [Home](.) |
