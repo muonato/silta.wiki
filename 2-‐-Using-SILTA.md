@@ -131,7 +131,7 @@ Task name changed
 
 ### Append template
 > [!NOTE]
-> Templates may be appended to tasks
+> Tasks on appended template become sub-tasks
 
 Select new task to edit
 
