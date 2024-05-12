@@ -1,6 +1,6 @@
 ## Document Index
 > [!TIP]
-> _Organizing documents using links_
+> _Organizing documents to accessible links_
 
 Start application with new database
 
