@@ -1,4 +1,3 @@
-Getting started
 ## Linux
 
 1. Install python using Linux package manager
