@@ -48,10 +48,11 @@ Attribute is updated on the task
 
 ![attribute-5](https://github.com/muonato/silta/assets/43796235/897ceebc-80c7-46f9-9728-83e42a4f6301)
 
-### New template
+## Templates
 > [!NOTE]
 > Repeating tasks may be defined as templates
 
+## New template
 Select 'New template' on the main toolbar
 
 ![template-1](https://github.com/muonato/silta/assets/43796235/dfc9fe85-cd6d-4174-a3e1-de6595dca13e)
