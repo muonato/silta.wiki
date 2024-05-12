@@ -25,4 +25,6 @@
 
 ## [Reference](Reference)
 
+[Startup parameters](Reference#startup-parameters)
+
 [Task icons](Reference#task-icons)
