@@ -65,4 +65,16 @@ Task icon is displayed in the list view
 |time.png|![time](https://github.com/muonato/silta/assets/43796235/6bff2b44-ab4f-4c19-89c3-7d37bce64a4c)|
 |time_w.png| |
 
+## Themes
+> [!NOTE]
+> _Apply theme with '--theme' startup parameter_
+
+**Silta (default)** `ui/silta`
+
+![themes-1](https://github.com/muonato/silta/assets/43796235/2ff26f63-8855-44cb-90dc-de36112a8681)
+
+**Dark** `ui/dark`
+
+![themes-2](https://github.com/muonato/silta/assets/43796235/525bafc1-bab5-466d-ab22-97454ca38aee)
+
 SILTA Wiki | [Home](.) |
