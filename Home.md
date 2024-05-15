@@ -32,3 +32,5 @@
 [Startup parameters](Reference#startup-parameters)
 
 [Task icons](Reference#task-icons)
+
+[Themes](Reference#themes)
