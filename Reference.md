@@ -69,11 +69,11 @@ Task icon is displayed in the list view
 > [!NOTE]
 > _Apply theme with '--theme' startup parameter_
 
-**Silta (default)** `ui/silta`
+**Silta (default)** `--theme ui/silta`
 
 ![themes-1](https://github.com/muonato/silta/assets/43796235/2ff26f63-8855-44cb-90dc-de36112a8681)
 
-**Dark** `ui/dark`
+**Dark** `--theme ui/dark`
 
 ![themes-2](https://github.com/muonato/silta/assets/43796235/525bafc1-bab5-466d-ab22-97454ca38aee)
 
