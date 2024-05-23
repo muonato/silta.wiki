@@ -75,10 +75,8 @@ Update customer support ticket status on completion
 
 ## Digital Forensics
 > [!TIP]
-> _Database for managing digital forensics investigations_
+> You may use SILTA in the style of [Kirjuri](https://github.com/AnttiKurittu/kirjuri) application
 
-> You may use SILTA for digital forensics much the same way as Kirjuri application
-
-`$ ./app.py -d silta-d4n6.db`
+Launch the application with predefined digital forensics database `$ ./app.py -d silta-d4n6.db`
 
 SILTA Wiki | [Home](.) |
