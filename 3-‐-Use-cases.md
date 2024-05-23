@@ -73,5 +73,10 @@ Update customer support ticket status on completion
 
 ![customer-6](https://github.com/muonato/silta/assets/43796235/e6633d89-f560-4f89-aaa1-2a4248e23a1e)
 
-###
+## Digital Forensics
+> [!TIP]
+> _SILTA database for managing digital forensics investigations_
+
+`$ ./app.py -d silta-d4n6.db`
+
 SILTA Wiki | [Home](.) |
