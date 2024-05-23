@@ -69,7 +69,7 @@ Append templates for support notes as needed - update status on delivery
 
 ![customer-5](https://github.com/muonato/silta/assets/43796235/821b8275-de2f-4301-be5d-651d8b25c47a)
 
-Update customer support ticket status on successful completion
+Update customer support ticket status on completion
 
 ![customer-6](https://github.com/muonato/silta/assets/43796235/e6633d89-f560-4f89-aaa1-2a4248e23a1e)
 
