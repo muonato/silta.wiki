@@ -24,8 +24,9 @@
 
 ## [3 - Use cases](3-%E2%80%90-Use-Cases)
 
-- [Documents index](3-%E2%80%90-Use-Cases#documents-index)
-- [Customer support](3-%E2%80%90-Use-Cases#customer-support)
+- [Documents Index](3-%E2%80%90-Use-Cases#documents-index)
+- [Customer Support](3-%E2%80%90-Use-Cases#customer-support)
+- [Digital Forensics](3-%E2%80%90-Use-cases#digital-forensics)
 
 ## [Reference](Reference)
 
