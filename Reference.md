@@ -84,6 +84,14 @@ Task icon is displayed in the list view
 |df_iphone.png|![df_iphone](https://github.com/muonato/silta/assets/43796235/85d5171f-62ab-4fd7-bf39-9f6e1d53753b)|
 |df_laptop.png|![df_laptop](https://github.com/muonato/silta/assets/43796235/157965d3-60b6-4e6d-9e7c-ae1a3f9e7aae)|
 |df_location.png|![df_location](https://github.com/muonato/silta/assets/43796235/fe840340-0df2-4930-94ae-7833bd887adb)|
+|df_network.png|![df_network](https://github.com/muonato/silta/assets/43796235/9564ecff-aff2-4771-9c8b-134d12b65103)|
+|df_router.png|![df_router](https://github.com/muonato/silta/assets/43796235/0c560fa5-b345-4436-95c6-13031f65d320)|
+|df_sdcard.png|![df_sdcard](https://github.com/muonato/silta/assets/43796235/e176ee30-4eec-4928-b82f-b79e5f393351)|
+|df_securitycam.png|![df_securitycam](https://github.com/muonato/silta/assets/43796235/37336a8a-f971-4076-98e9-f7f34f84b6a1)|
+|df_server.png|![df_server](https://github.com/muonato/silta/assets/43796235/af9cfebe-7dc6-44f7-b0a5-6b25f234aaf8)|
+|df_simcard.png|![df_simcard](https://github.com/muonato/silta/assets/43796235/44b4dd43-abd2-4fd4-b16a-32f7d06236a5)|
+|df_smartphone.png|![df_smartphone](https://github.com/muonato/silta/assets/43796235/0d27443d-339a-4abb-86b2-6812a9146441)|
+|df_storage.png|![df_storage](https://github.com/muonato/silta/assets/43796235/aff02b7c-7152-4981-9a11-707b9826749a)|
 
 
 ## Themes
