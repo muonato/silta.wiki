@@ -48,7 +48,7 @@ Task icon is displayed in the list view
 
 ![icons-5](https://github.com/muonato/silta/assets/43796235/3dea7073-5c4d-4bda-bb42-1ddc50729cdd)
 
-> SILTA Icons: Miscellaneous
+> **SILTA Icons: Miscellaneous**
 
 | Name | Icon |
 |-----:|------|
@@ -59,7 +59,7 @@ Task icon is displayed in the list view
 |star.png|![star](https://github.com/muonato/silta/assets/43796235/fc29bbba-f346-4fc0-9a5d-fe1101f15d07)|
 |time.png|![time](https://github.com/muonato/silta/assets/43796235/6bff2b44-ab4f-4c19-89c3-7d37bce64a4c)|
 
-> SILTA Icons: Digital Forensics
+> **SILTA Icons: Digital Forensics**
 
 | Name | Icon |
 |-----:|------|
@@ -76,7 +76,14 @@ Task icon is displayed in the list view
 |df_database.png|![df_database](https://github.com/muonato/silta/assets/43796235/6086676b-46ff-452a-8891-fc4493cbf9d8)|
 |df_desktop.png|![df_desktop](https://github.com/muonato/silta/assets/43796235/619d07c9-e8b7-4ad9-a580-00bcbf76e727)|
 |df_disk.png|![df_disk](https://github.com/muonato/silta/assets/43796235/5e7da425-9878-4df8-9bbf-a389a5071616)|
-
+|df_dongle.png|![df_dongle](https://github.com/muonato/silta/assets/43796235/847db7b3-6a8f-4278-8ccf-8145aaf7d4b2)|
+|df_drives.png|![df_drives](https://github.com/muonato/silta/assets/43796235/c2538cf6-a425-4bbb-9be4-cfc9e6439ff1)|
+|df_idcard.png|![df_idcard](https://github.com/muonato/silta/assets/43796235/f85400b7-1582-4c51-9cc3-b65f1a903fe4)|
+|df_iface.png|![df_iface](https://github.com/muonato/silta/assets/43796235/ea341432-c798-433f-b7fa-60e5f9e3d04f)|
+|df_image.png|![df_image](https://github.com/muonato/silta/assets/43796235/38005cd1-0836-4cbf-9cc8-02b490eea61f)|
+|df_iphone.png|![df_iphone](https://github.com/muonato/silta/assets/43796235/85d5171f-62ab-4fd7-bf39-9f6e1d53753b)|
+|df_laptop.png|![df_laptop](https://github.com/muonato/silta/assets/43796235/157965d3-60b6-4e6d-9e7c-ae1a3f9e7aae)|
+|df_location.png|![df_location](https://github.com/muonato/silta/assets/43796235/fe840340-0df2-4930-94ae-7833bd887adb)|
 
 
 ## Themes
