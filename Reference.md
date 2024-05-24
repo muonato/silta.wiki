@@ -72,6 +72,9 @@ Task icon is displayed in the list view
 |df_camera.png|![df_camera](https://github.com/muonato/silta/assets/43796235/d6d69c65-6fa0-494f-8e6b-dded982f678e)|
 |df_case.png|![df_case](https://github.com/muonato/silta/assets/43796235/b438170c-b2fb-4a6b-b27e-68f88250912a)|
 |df_cloud.png|![df_cloud](https://github.com/muonato/silta/assets/43796235/b78eb890-ed9b-49a1-a517-211f4cde0204)|
+|df_database.png|![df_database](https://github.com/muonato/silta/assets/43796235/6086676b-46ff-452a-8891-fc4493cbf9d8)|
+|df_desktop.png|![df_desktop](https://github.com/muonato/silta/assets/43796235/619d07c9-e8b7-4ad9-a580-00bcbf76e727)|
+|df_disk.png|![df_disk](https://github.com/muonato/silta/assets/43796235/5e7da425-9878-4df8-9bbf-a389a5071616)|
 
 
 
