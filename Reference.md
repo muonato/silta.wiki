@@ -20,7 +20,7 @@ optional arguments:
   -d DATABASE, --database DATABASE
                         sqlite database file
   -t THEME, --theme THEME
-                        browser theme path, default: 'ui/silta'
+                        frontend theme name, default: 'suomi'
 ```
 ## Task icons
 > [!NOTE]
