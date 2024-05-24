@@ -48,7 +48,7 @@ Task icon is displayed in the list view
 
 ![icons-5](https://github.com/muonato/silta/assets/43796235/3dea7073-5c4d-4bda-bb42-1ddc50729cdd)
 
-**Miscellaneous Icons**
+**Miscellaneous**
 
 | Name | Icon |
 |-----:|------|
@@ -59,7 +59,7 @@ Task icon is displayed in the list view
 |star.png|![star](https://github.com/muonato/silta/assets/43796235/fc29bbba-f346-4fc0-9a5d-fe1101f15d07)|
 |time.png|![time](https://github.com/muonato/silta/assets/43796235/6bff2b44-ab4f-4c19-89c3-7d37bce64a4c)|
 
-**Digital Forensics Icons**
+**Digital Forensics**
 | Name | Icon |
 |-----:|------|
 |df_adapter.png|![df_adapter](https://github.com/muonato/silta/assets/43796235/27dedd4d-402b-490a-8428-71a08b51fa69)|
@@ -69,7 +69,9 @@ Task icon is displayed in the list view
 |df_approval.png|![df_approval](https://github.com/muonato/silta/assets/43796235/33216efc-e783-44b7-9f7a-7af8cbe4e8ed)|
 |df_bitcoin.png|![df_bitcoin](https://github.com/muonato/silta/assets/43796235/04cf15be-7328-47c5-aa2e-b027c39df521)|
 |df_bluetooth.png|![df_bluetooth](https://github.com/muonato/silta/assets/43796235/e41d4077-eaae-4d46-9c7b-d25f0b783993)|
-
+|df_camera.png|![df_camera](https://github.com/muonato/silta/assets/43796235/d6d69c65-6fa0-494f-8e6b-dded982f678e)|
+|df_case.png|![df_case](https://github.com/muonato/silta/assets/43796235/b438170c-b2fb-4a6b-b27e-68f88250912a)|
+|df_cloud.png|![df_cloud](https://github.com/muonato/silta/assets/43796235/b78eb890-ed9b-49a1-a517-211f4cde0204)|
 
 
 
