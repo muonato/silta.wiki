@@ -65,6 +65,11 @@ Task icon is displayed in the list view
 |df_adapter.png|![df_adapter](https://github.com/muonato/silta/assets/43796235/27dedd4d-402b-490a-8428-71a08b51fa69)|
 |df_airtag.png|![df_airtag](https://github.com/muonato/silta/assets/43796235/51c46142-340c-45b3-b267-fc213a9e3592)|
 |df_android.png|![df_android](https://github.com/muonato/silta/assets/43796235/812dbfb2-f6bf-4905-a270-2b2d94e1ddf8)|
+|df_appliance.png|![df_appliance](https://github.com/muonato/silta/assets/43796235/e473c77a-30a0-42be-9fbd-ac80b841d777)|
+|df_approval.png|![df_approval](https://github.com/muonato/silta/assets/43796235/33216efc-e783-44b7-9f7a-7af8cbe4e8ed)|
+|df_bitcoin.png|![df_bitcoin](https://github.com/muonato/silta/assets/43796235/04cf15be-7328-47c5-aa2e-b027c39df521)|
+|df_bluetooth.png|![df_bluetooth](https://github.com/muonato/silta/assets/43796235/e41d4077-eaae-4d46-9c7b-d25f0b783993)|
+
 
 
 
