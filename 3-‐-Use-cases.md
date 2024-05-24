@@ -77,6 +77,9 @@ Update customer support ticket status on completion
 > [!TIP]
 > Utilize SILTA in the style of [Kirjuri](https://github.com/AnttiKurittu/kirjuri) application
 
+> [!WARNING]
+> This is upcoming feature in development
+
 Launch the application with predefined digital forensics database `$ ./app.py -d silta-d4n6.db`
 
 SILTA Wiki | [Home](.) |
