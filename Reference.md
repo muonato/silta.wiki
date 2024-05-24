@@ -63,7 +63,7 @@ Task icon is displayed in the list view
 > [!NOTE]
 > _Apply theme with '--theme' startup parameter_
 
-**Silta (default)** `--theme silta`
+**Silta (default)** `--theme suomi`
 
 ![themes-1](https://github.com/muonato/silta/assets/43796235/2ff26f63-8855-44cb-90dc-de36112a8681)
 
