@@ -48,7 +48,7 @@ Task icon is displayed in the list view
 
 ![icons-5](https://github.com/muonato/silta/assets/43796235/3dea7073-5c4d-4bda-bb42-1ddc50729cdd)
 
-**Miscellaneous**
+> SILTA Icons: Miscellaneous
 
 | Name | Icon |
 |-----:|------|
@@ -59,7 +59,8 @@ Task icon is displayed in the list view
 |star.png|![star](https://github.com/muonato/silta/assets/43796235/fc29bbba-f346-4fc0-9a5d-fe1101f15d07)|
 |time.png|![time](https://github.com/muonato/silta/assets/43796235/6bff2b44-ab4f-4c19-89c3-7d37bce64a4c)|
 
-**Digital Forensics**
+> SILTA Icons: Digital Forensics
+
 | Name | Icon |
 |-----:|------|
 |df_adapter.png|![df_adapter](https://github.com/muonato/silta/assets/43796235/27dedd4d-402b-490a-8428-71a08b51fa69)|
