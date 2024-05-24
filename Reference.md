@@ -48,11 +48,6 @@ Task icon is displayed in the list view
 
 ![icons-5](https://github.com/muonato/silta/assets/43796235/3dea7073-5c4d-4bda-bb42-1ddc50729cdd)
 
-**Digital Forensics Icons**
-| Name | Icon | Name | Icon | Name | Icon | Name | Icon |
-|-----:|------|-----:|------|-----:|------|-----:|------|
-|df_adapter.png|![df_adapter](https://github.com/muonato/silta/assets/43796235/27dedd4d-402b-490a-8428-71a08b51fa69)|
-
 **Miscellaneous Icons**
 
 | Name | Icon |
@@ -64,9 +59,18 @@ Task icon is displayed in the list view
 |star.png|![star](https://github.com/muonato/silta/assets/43796235/fc29bbba-f346-4fc0-9a5d-fe1101f15d07)|
 |time.png|![time](https://github.com/muonato/silta/assets/43796235/6bff2b44-ab4f-4c19-89c3-7d37bce64a4c)|
 
+**Digital Forensics Icons**
+| Name | Icon |
+|-----:|------|
+|df_adapter.png|![df_adapter](https://github.com/muonato/silta/assets/43796235/27dedd4d-402b-490a-8428-71a08b51fa69)|
+|df_airtag.png|![df_airtag](https://github.com/muonato/silta/assets/43796235/51c46142-340c-45b3-b267-fc213a9e3592)|
+|df_android.png|![df_android](https://github.com/muonato/silta/assets/43796235/812dbfb2-f6bf-4905-a270-2b2d94e1ddf8)|
+
+
+
 ## Themes
 > [!NOTE]
-> _Apply theme with '--theme' startup parameter_
+> _Apply theme with startup parameter '-t' or '--theme'_
 
 **Suomi (default)** `--theme suomi`
 
