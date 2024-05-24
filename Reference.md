@@ -48,10 +48,15 @@ Task icon is displayed in the list view
 
 ![icons-5](https://github.com/muonato/silta/assets/43796235/3dea7073-5c4d-4bda-bb42-1ddc50729cdd)
 
-**Predefined icons**
+**Digital Forensics Icons**
+| Name | Icon | Name | Icon | Name | Icon | Name | Icon |
+|-----:|------|-----:|------|-----:|------|-----:|------|
+|df_adapter.png|![df_adapter](https://github.com/muonato/silta/assets/43796235/27dedd4d-402b-490a-8428-71a08b51fa69)|
+
+**Miscellaneous Icons**
 
 | Name | Icon |
-|-----:|---------------|
+|-----:|------|
 |cube.png|![cube](https://github.com/muonato/silta/assets/43796235/c0a723d7-d06f-459e-b361-e882b3abda82)|
 |document.png|![document](https://github.com/muonato/silta/assets/43796235/341bc62d-6e40-4aff-a00e-58720d456290)|
 |globe.png|![globe](https://github.com/muonato/silta/assets/43796235/d09ead77-57c4-4bf4-9f3e-28ca868fae88)|
