@@ -94,7 +94,7 @@ Task icon is displayed in the list view
 |df_simcard.png|![df_simcard](https://github.com/muonato/silta/assets/43796235/44b4dd43-abd2-4fd4-b16a-32f7d06236a5)|
 |df_smartphone.png|![df_smartphone](https://github.com/muonato/silta/assets/43796235/0d27443d-339a-4abb-86b2-6812a9146441)|
 |df_tablet.png|![df_tablet](https://github.com/muonato/silta/assets/43796235/136e9284-2d62-4d58-856a-4f31c0ec4ec7)|
-|df_towercase.png|![df_towercase](https://github.com/muonato/silta/assets/43796235/429c6404-43fd-467d-9a8e-08eb2624dfe2)|
+|df_towercase.png|![df_towercase](https://github.com/muonato/silta/assets/43796235/76d31a7e-ed09-4062-ae95-558f895cb003)|
 |df_transmit.png|![df_transmit](https://github.com/muonato/silta/assets/43796235/9a93e028-6c8e-4815-a658-b6b87d68c6fb)|
 |df_usbcon.png|![df_usbcon](https://github.com/muonato/silta/assets/43796235/31dc63c4-2aba-4eb3-aeff-125c52202d9c)|
 |df_usbkey.png|![df_usbkey](https://github.com/muonato/silta/assets/43796235/b18756a4-1238-4716-b8d9-6a9ae63dfec7)|
