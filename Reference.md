@@ -74,10 +74,10 @@ Task icon is displayed in the list view
 |df_case.png|![df_case](https://github.com/muonato/silta/assets/43796235/b438170c-b2fb-4a6b-b27e-68f88250912a)|
 |df_cloud.png|![df_cloud](https://github.com/muonato/silta/assets/43796235/b78eb890-ed9b-49a1-a517-211f4cde0204)|
 |df_database.png|![df_database](https://github.com/muonato/silta/assets/43796235/6086676b-46ff-452a-8891-fc4493cbf9d8)|
-|df_desktop.png|![df_desktop](https://github.com/muonato/silta/assets/43796235/619d07c9-e8b7-4ad9-a580-00bcbf76e727)|
 |df_disk.png|![df_disk](https://github.com/muonato/silta/assets/43796235/5e7da425-9878-4df8-9bbf-a389a5071616)|
 |df_dongle.png|![df_dongle](https://github.com/muonato/silta/assets/43796235/847db7b3-6a8f-4278-8ccf-8145aaf7d4b2)|
 |df_drives.png|![df_drives](https://github.com/muonato/silta/assets/43796235/c2538cf6-a425-4bbb-9be4-cfc9e6439ff1)|
+|df_ext_hdd|![df_ext_hdd](https://github.com/muonato/silta/assets/43796235/30db01f4-02d7-45aa-80eb-62798603ce4c)|
 |df_idcard.png|![df_idcard](https://github.com/muonato/silta/assets/43796235/f85400b7-1582-4c51-9cc3-b65f1a903fe4)|
 |df_iface.png|![df_iface](https://github.com/muonato/silta/assets/43796235/ea341432-c798-433f-b7fa-60e5f9e3d04f)|
 |df_image.png|![df_image](https://github.com/muonato/silta/assets/43796235/38005cd1-0836-4cbf-9cc8-02b490eea61f)|
