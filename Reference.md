@@ -88,6 +88,8 @@ Task icon is displayed in the list view
 |df_location.png|![df_location](https://github.com/muonato/silta/assets/43796235/fe840340-0df2-4930-94ae-7833bd887adb)|
 |df_nas.png|![df_nas](https://github.com/muonato/silta/assets/43796235/5984e0aa-5ee5-4acb-82dd-44ed0d858011)|
 |df_network.png|![df_network](https://github.com/muonato/silta/assets/43796235/9564ecff-aff2-4771-9c8b-134d12b65103)|
+|df_phonecall.png|![df_phonecall](https://github.com/muonato/silta/assets/43796235/a178270f-b6bf-465d-9959-1b5c9cb14d5a)|
+|df_raspberry.png|![df_raspberry](https://github.com/muonato/silta/assets/43796235/e7ca1501-3484-49ef-9855-a1d7addb3d87)|
 |df_router.png|![df_router](https://github.com/muonato/silta/assets/43796235/0c560fa5-b345-4436-95c6-13031f65d320)|
 |df_sdcard.png|![df_sdcard](https://github.com/muonato/silta/assets/43796235/e176ee30-4eec-4928-b82f-b79e5f393351)|
 |df_securitycam.png|![df_securitycam](https://github.com/muonato/silta/assets/43796235/37336a8a-f971-4076-98e9-f7f34f84b6a1)|
