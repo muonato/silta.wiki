@@ -100,6 +100,7 @@ Task icon is displayed in the list view
 |df_usbkey.png|![df_usbkey](https://github.com/muonato/silta/assets/43796235/b18756a4-1238-4716-b8d9-6a9ae63dfec7)|
 |df_videocam.png|![df_videocam](https://github.com/muonato/silta/assets/43796235/c44e6451-16c1-4855-b16e-1a6afa0cb733)|
 |df_video.png|![df_video](https://github.com/muonato/silta/assets/43796235/58a55593-746e-4e97-8df2-3373d04525b7)|
+|df_watch.png|![df_watch](https://github.com/muonato/silta/assets/43796235/f4075bb7-d051-4d1e-b962-277fd0d1f85b)|
 |df_wifi.png|![df_wifi](https://github.com/muonato/silta/assets/43796235/e3ba9406-3870-4df6-a9e8-37cdaa358419)|
 
 ## Themes
