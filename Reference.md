@@ -74,6 +74,7 @@ Task icon is displayed in the list view
 |df_case.png|![df_case](https://github.com/muonato/silta/assets/43796235/b438170c-b2fb-4a6b-b27e-68f88250912a)|
 |df_cloud.png|![df_cloud](https://github.com/muonato/silta/assets/43796235/b78eb890-ed9b-49a1-a517-211f4cde0204)|
 |df_database.png|![df_database](https://github.com/muonato/silta/assets/43796235/6086676b-46ff-452a-8891-fc4493cbf9d8)|
+|df_deskmac.png|![df_deskmac](https://github.com/muonato/silta/assets/43796235/a4c58823-1635-4af2-b153-df111335d553)|
 |df_desktop.png|![df_desktop](https://github.com/muonato/silta/assets/43796235/3eed202f-e2de-4024-a6cd-cf0371f9457c)
 |df_disk.png|![df_disk](https://github.com/muonato/silta/assets/43796235/5e7da425-9878-4df8-9bbf-a389a5071616)|
 |df_dongle.png|![df_dongle](https://github.com/muonato/silta/assets/43796235/847db7b3-6a8f-4278-8ccf-8145aaf7d4b2)|
@@ -102,6 +103,7 @@ Task icon is displayed in the list view
 |df_video.png|![df_video](https://github.com/muonato/silta/assets/43796235/58a55593-746e-4e97-8df2-3373d04525b7)|
 |df_watch.png|![df_watch](https://github.com/muonato/silta/assets/43796235/f4075bb7-d051-4d1e-b962-277fd0d1f85b)|
 |df_wifi.png|![df_wifi](https://github.com/muonato/silta/assets/43796235/e3ba9406-3870-4df6-a9e8-37cdaa358419)|
+|df_wireless.png|![df_wireless](https://github.com/muonato/silta/assets/43796235/87e22baa-13b3-45f4-9218-75e9b6978b46)|
 
 ## Themes
 > [!NOTE]
