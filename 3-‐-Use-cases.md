@@ -82,7 +82,8 @@ Update customer support ticket status on completion
 
 Launch the application with your working copy of digital forensics database
 
-**Linux** `$ ./app.py -d ~/my_forensics.db -t d4n6`
-**Windows** `PS> python.exe app.py -d ~\Documents\my_forensics.db -t d4n6
+**Linux :** `$ ./app.py -d ~/my_forensics.db -t d4n6`
+
+**Windows :** `PS> python.exe app.py -d ~\Documents\my_forensics.db -t d4n6`
 
 SILTA Wiki | [Home](.) |
