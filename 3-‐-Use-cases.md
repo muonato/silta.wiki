@@ -67,9 +67,12 @@ Append predefined digital forensics template to describe evidence processing
 
 ![forensics-5](https://github.com/muonato/silta/assets/43796235/9f3408d8-a2de-4423-8d6b-aef602af0818)
 
-Evidence task with appended processing template
+Evidence task with appended 'Processing' template
 
 ![forensics-6](https://github.com/muonato/silta/assets/43796235/40bb5db2-e4d0-49aa-b12c-2308a8d87721)
 
+Template describes the phases in digital forensics methodology
+
+![forensics-7](https://github.com/muonato/silta/assets/43796235/23b5e145-9c4a-4afd-b87e-e4d5aeda9779)
 
 SILTA Wiki | [Home](.) |
