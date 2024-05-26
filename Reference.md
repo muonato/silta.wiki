@@ -120,6 +120,10 @@ Task icon is displayed in the list view
 
 **Dark** `--theme dark`
 
-![themes-2](https://github.com/muonato/silta/assets/43796235/525bafc1-bab5-466d-ab22-97454ca38aee)
+![themes-2](https://github.com/muonato/silta/assets/43796235/b458e79e-5302-4d08-a538-3b802420afab)
+
+**d4n6** `--theme d4n6`
+
+![themes-3](https://github.com/muonato/silta/assets/43796235/a0658e9a-12f0-407b-a34d-6fa52a16ed25)
 
 SILTA Wiki | [Home](.) |
