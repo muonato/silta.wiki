@@ -50,4 +50,8 @@ Add case investigation tasks as needed
 
 ![forensics-1](https://github.com/muonato/silta/assets/43796235/66bd3ec0-cb2d-4b2c-94fc-48b78c577a18)
 
+Append predefined digital forensics templates to case investigation
+> See section [2 - Using SILTA - Append template](2-%E2%80%90-Using-SILTA#append-template)
+
+
 SILTA Wiki | [Home](.) |
