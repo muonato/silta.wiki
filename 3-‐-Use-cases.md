@@ -77,9 +77,12 @@ Update customer support ticket status on completion
 > [!TIP]
 > Utilize SILTA in the style of [Kirjuri](https://github.com/AnttiKurittu/kirjuri) application
 
-> [!WARNING]
-> This is upcoming feature in development
+> [!TIP]
+> Backup the predefined digital forensics database `data/d4n6.db` to your home folder as working copy
 
-Launch the application with predefined digital forensics database `$ ./app.py -d silta-d4n6.db`
+Launch the application with your working copy of digital forensics database
+
+**Linux** `$ ./app.py -d ~/my_forensics.db -t d4n6`
+**Windows** `PS> python.exe app.py -d ~\Documents\my_forensics.db -t d4n6
 
 SILTA Wiki | [Home](.) |
