@@ -57,7 +57,7 @@ Append predefined digital forensics templates to case investigation
 
 Case investigation task with appended 'Case File' and 'Evidence' templates
 
-![forensics-3](https://github.com/muonato/silta/assets/43796235/fabb3deb-a800-447f-a609-f17f77b8a49d)
+![forensics-3](https://github.com/muonato/silta/assets/43796235/c40e9e36-7ce8-4d48-b528-92a740c92c80)
 
 Modify evidence to add information as needed
 
