@@ -4,7 +4,7 @@
 
 Start application with new database
 
-* `$ ./app.py -d /home/user/support.db`
+* `$ ./app.py -d ~/support.db`
 
 Add new template for customer information
 > See section [2 - Using SILTA - Templates](2-‐-Using-SILTA#templates)
