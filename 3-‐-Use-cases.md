@@ -61,7 +61,7 @@ Case investigation task with appended 'Case File' and 'Evidence' templates
 
 Modify evidence details on the investigation task
 
-![forensics-4](https://github.com/muonato/silta/assets/43796235/3f35c6a2-aead-49b9-8ce6-c5e6b1581122)
+![forensics-4](https://github.com/muonato/silta/assets/43796235/fe44c516-a7ce-4b77-ab86-13d9be06930b)
 
 
 SILTA Wiki | [Home](.) |
