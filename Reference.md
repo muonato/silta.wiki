@@ -56,6 +56,7 @@ Task icon is displayed in the list view
 |document.png|![document](https://github.com/muonato/silta/assets/43796235/341bc62d-6e40-4aff-a00e-58720d456290)|
 |globe.png|![globe](https://github.com/muonato/silta/assets/43796235/d09ead77-57c4-4bf4-9f3e-28ca868fae88)|
 |heart.png|![heart](https://github.com/muonato/silta/assets/43796235/725ed235-531e-4a33-ade5-0cbe8b768315)|
+|mark.png|![mark](https://github.com/muonato/silta/assets/43796235/c2143694-ec66-4180-95f5-3f3eea40b1db)|
 |star.png|![star](https://github.com/muonato/silta/assets/43796235/fc29bbba-f346-4fc0-9a5d-fe1101f15d07)|
 |time.png|![time](https://github.com/muonato/silta/assets/43796235/6bff2b44-ab4f-4c19-89c3-7d37bce64a4c)|
 
