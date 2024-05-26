@@ -41,9 +41,13 @@ Update customer support ticket status on completion
 
 Launch the application with your working copy of digital forensics database
 
-**Linux :** `$ ./app.py -d ~/my_forensics.db -t d4n6`
+* **Linux :** `$ ./app.py -d ~/my_forensics.db -t d4n6`
 
-**Windows :** `PS> python.exe app.py -d ~\Documents\my_forensics.db -t d4n6`
+* **Windows :** `PS> python.exe app.py -d ~\Documents\my_forensics.db -t d4n6`
 
+Add case investigation tasks as needed
+> See section [2 - Using SILTA - Tasks](2-%E2%80%90-Using-SILTA#tasks)
+
+![forensics-1](https://github.com/muonato/silta/assets/43796235/66bd3ec0-cb2d-4b2c-94fc-48b78c577a18)
 
 SILTA Wiki | [Home](.) |
