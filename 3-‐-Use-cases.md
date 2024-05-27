@@ -21,7 +21,7 @@ Add customer support tickets as needed
 ![customer-3](https://github.com/muonato/silta/assets/43796235/5cb8bfd3-c096-43d6-a6a0-a66f409f02e1)
 
 Append template to ticket for customer information
-> See section [2 - Using SILTA - Append template](https://github.com/muonato/silta/wiki/2-%E2%80%90-Using-SILTA#append-template)
+> See section [2 - Using SILTA - Append template](https://github.com/muonato/silta/wiki/2---Using-SILTA#append-template)
 
 ![customer-4](https://github.com/muonato/silta/assets/43796235/cd9c39a5-6df8-4291-9492-6dbb18b72a85)
 
