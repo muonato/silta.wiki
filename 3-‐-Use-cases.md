@@ -35,7 +35,7 @@ Update customer support ticket status on completion
 
 ## Digital Forensics
 > [!TIP]
-> Utilize SILTA as digital forensics tool in the style of [Kirjuri](https://github.com/AnttiKurittu/kirjuri) application
+> Utilize SILTA in digital forensics workflow with accompanied theme and predefined database
 >
 > Backup the digital forensics database `data/d4n6.db` to your home folder as working copy
 
