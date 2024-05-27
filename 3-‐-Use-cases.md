@@ -37,7 +37,7 @@ Update customer support ticket status on completion
 > [!TIP]
 > Utilize SILTA in digital forensics workflow with accompanied theme and predefined database
 >
-> Backup the digital forensics database `data/d4n6.db` to your home folder as working copy
+> Before you begin - backup the database `data/d4n6.db` to your home folder as working copy
 
 Launch the application with your working copy of digital forensics database
 
