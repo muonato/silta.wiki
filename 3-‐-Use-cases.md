@@ -63,7 +63,7 @@ Modify evidence to specify details as needed
 
 ![forensics-4](https://github.com/muonato/silta/assets/43796235/fe44c516-a7ce-4b77-ab86-13d9be06930b)
 
-Append predefined digital forensics template to describe evidence processing
+Append the selected template to describe evidence processing
 
 ![forensics-5](https://github.com/muonato/silta/assets/43796235/9f3408d8-a2de-4423-8d6b-aef602af0818)
 
