@@ -39,7 +39,7 @@ Update customer support ticket status on completion
 >
 > Before you begin - backup the database `data/d4n6.db` to your home folder as working copy
 
-Launch the application with your working copy of digital forensics database
+Launch SILTA with your working copy of `data/d4n6.db` database
 
 * **Linux :** `$ ./app.py -d ~/my_forensics.db -t d4n6`
 
