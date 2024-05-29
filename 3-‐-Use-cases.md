@@ -71,7 +71,7 @@ Evidence task with appended 'Processing' template
 
 ![forensics-6](https://github.com/muonato/silta/assets/43796235/40bb5db2-e4d0-49aa-b12c-2308a8d87721)
 
-Template name 'Processing' describes the phases in digital forensics methodology
+Template named 'Processing' describes the phases in digital forensics methodology
 
 ![forensics-7](https://github.com/muonato/silta/assets/43796235/23b5e145-9c4a-4afd-b87e-e4d5aeda9779)
 
