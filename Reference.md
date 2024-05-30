@@ -22,7 +22,7 @@ optional arguments:
   -t THEME, --theme THEME
                         frontend theme name, default: 'suomi'
 ```
-> SILTA Icons
+## Icons
 
 ![icons](https://github.com/muonato/silta/assets/43796235/c7ae93a8-fb5f-44c5-ab1c-8c9ba2edee62)
 
