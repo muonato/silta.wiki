@@ -23,7 +23,11 @@ optional arguments:
                         frontend theme name, default: 'suomi'
 ```
 ## Icons
-
+> [!NOTE]
+> _Icon provides a quick visual clue to task subject_
+>
+> _Task icons are located in the application folder `ui/icons`
+>
 ![icons](https://github.com/muonato/silta/assets/43796235/c7ae93a8-fb5f-44c5-ab1c-8c9ba2edee62)
 
 ## Themes
