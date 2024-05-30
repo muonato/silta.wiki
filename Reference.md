@@ -22,32 +22,6 @@ optional arguments:
   -t THEME, --theme THEME
                         frontend theme name, default: 'suomi'
 ```
-## Task icons
-> [!NOTE]
-> _Icons provide a quick visual clue to tasks_
->
-> Save icons to folder `ui/icons/` in PNG format
-
-Select 'New attribute' on the task toolbar
-
-![icons-1](https://github.com/muonato/silta/assets/43796235/fcffc89b-0255-49fe-8800-92064e3b30e7)
-
-Select attribute type 'Icon' from the pull-down menu
-
-![icons-2](https://github.com/muonato/silta/assets/43796235/37a4807e-a529-46c1-9f43-230fb06f3872)
-
-Input attribute name and select 'Save'
-
-![icons-3](https://github.com/muonato/silta/assets/43796235/d6e1ad34-cdea-4fe3-9832-1be704145a46)
-
-Input filename to attribute content and select 'Save'
-
-![icons-4](https://github.com/muonato/silta/assets/43796235/85fdfb26-0630-4b87-987d-163fd16fd3d5)
-
-Task icon is displayed in the list view
-
-![icons-5](https://github.com/muonato/silta/assets/43796235/3dea7073-5c4d-4bda-bb42-1ddc50729cdd)
-
 > SILTA Icons
 
 ![icons](https://github.com/muonato/silta/assets/43796235/c7ae93a8-fb5f-44c5-ab1c-8c9ba2edee62)
