@@ -50,7 +50,7 @@ Task icon is displayed in the list view
 
 > SILTA Icons
 
-![icons-6](https://github.com/muonato/silta/assets/43796235/810b7e2b-4dbe-4696-9006-1cbf55228389)
+![icons](https://github.com/muonato/silta/assets/43796235/c7ae93a8-fb5f-44c5-ab1c-8c9ba2edee62)
 
 ## Themes
 > [!NOTE]
