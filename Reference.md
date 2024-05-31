@@ -24,7 +24,7 @@ optional arguments:
 ```
 ## Icons
 > [!NOTE]
-> _Icon provides a quick visual clue to task subject_
+> _Icon attribute provides a quick visual clue to the task_
 >
 > _Task icons are located in application folder_ `ui/icons`
 >
