@@ -32,7 +32,7 @@ optional arguments:
 
 ## Themes
 > [!NOTE]
-> _Apply theme with startup parameter '-t' or '--theme'_
+> _Apply theme with startup parameter '-t, --theme'_
 
 **Suomi (default)** `--theme suomi`
 
