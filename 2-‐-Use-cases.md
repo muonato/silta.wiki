@@ -1,6 +1,6 @@
 ## Digital Forensics
 > [!TIP]
-> Utilize SILTA in digital forensics workflow with accompanied theme and predefined database
+> Utilize SILTA in digital forensics with the accompanied theme and predefined database
 >
 > Before you begin - backup the database from `data/d4n6.db` to your home folder as working copy
 
