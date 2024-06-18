@@ -16,7 +16,7 @@ Add case investigation tasks as needed
 ![forensics-1](https://github.com/muonato/silta/assets/43796235/66bd3ec0-cb2d-4b2c-94fc-48b78c577a18)
 
 Append the predefined templates to your case investigation task
-> See section [3 - Tutorial - Append template](2-%E2%80%90-Tutorial#append-template)
+> See section [3 - Tutorial - Append template](3-%E2%80%90-Tutorial#append-template)
 
 ![forensics-2](https://github.com/muonato/silta/assets/43796235/540cb42d-2c7f-4519-b44e-e778b63192a8)
 
