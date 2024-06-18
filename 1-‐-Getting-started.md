@@ -1,3 +1,14 @@
+## Introduction
+
+We keep tabs on daily tasks in various ways. Some write notepad memos while others update checklists in a spreadsheet. Regardless of the tools, our goal is simply to define a task and report it’s progress for the most part. SILTA is aimed to managing tasks and reporting with a simple user interface that can be easily adapted for various usecase scenarios.
+
+**SILTA** application allows you to 
+
+* Track tasks dynamically with desired level of detail
+* Group series of tasks to reusable process templates
+* Set status of individual tasks or a process as a whole
+* Query for tasks with matching attributes
+
 ## Linux
 
 **1. Install python using Linux package manager**
