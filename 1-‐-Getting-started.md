@@ -1,6 +1,6 @@
 ## Introduction
 
-We keep tabs on daily tasks each in our own way. Some may document notes while others use spreadsheets. Regardless of the tool, our goal for the most part is simply to define a task and report it’s progress. SILTA is aimed to reporting tasks with a simple interface that can be easily adapted for multiple usecase scenarios.
+We keep tabs on daily tasks each in our own style. Some may keep notes in text editor while others use spreadsheets. Regardless of the tool of choice, our goal for the most part is simply to define a task and report it’s progress. SILTA is aimed to reporting tasks with a simple interface that can be easily adapted for multiple usecase scenarios.
 
 **SILTA** application allows you to 
 
