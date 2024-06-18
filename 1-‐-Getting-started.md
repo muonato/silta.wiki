@@ -1,6 +1,6 @@
 ## Introduction
 
-We keep tabs on daily tasks in various ways. Some write notepad memos while others update checklists in a spreadsheet. Regardless of the tools, our goal is simply to define a task and report it’s progress for the most part. SILTA is aimed to managing tasks and reporting with a simple user interface that can be easily adapted for various usecase scenarios.
+We keep tabs on daily tasks in various ways. Some write notepad memos while others update checklists in a spreadsheet. Regardless of the tools, our goal is simply to define a task and report it’s progress for the most part. SILTA is aimed to managing tasks and reporting with a simple user interface that can be easily adapted for multiple usecase scenarios.
 
 **SILTA** application allows you to 
 
