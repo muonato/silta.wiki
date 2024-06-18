@@ -49,7 +49,7 @@ Start application with new database
 * `$ ./app.py -d ~/support.db`
 
 Add new template for customer information
-> See section [3 - Tutorial - Templates](2-‐-Tutorial#templates)
+> See section [3 - Tutorial - Templates](3-‐-Tutorial#templates)
 
 ![customer-1](https://github.com/muonato/silta/assets/43796235/1a7b8708-7c57-44d8-8310-09f05af7a09f)
 
@@ -58,12 +58,12 @@ Add new template for support notes
 ![customer-2](https://github.com/muonato/silta/assets/43796235/e260b6c8-0e51-4c5d-ad14-d9195eda697c)
 
 Add customer support tickets as needed
-> See section [2 - Tutorial - Tasks](2-%E2%80%90-Tutorial#tasks)
+> See section [3 - Tutorial - Tasks](3-%E2%80%90-Tutorial#tasks)
 
 ![customer-3](https://github.com/muonato/silta/assets/43796235/5cb8bfd3-c096-43d6-a6a0-a66f409f02e1)
 
 Append template to ticket for customer information
-> See section [2 - Tutorial - Append template](https://github.com/muonato/silta/wiki/2---Tutorial#append-template)
+> See section [3 - Tutorial - Append template](https://github.com/muonato/silta/wiki/3---Tutorial#append-template)
 
 ![customer-4](https://github.com/muonato/silta/assets/43796235/cd9c39a5-6df8-4291-9492-6dbb18b72a85)
 
