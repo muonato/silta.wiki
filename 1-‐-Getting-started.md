@@ -1,12 +1,12 @@
 ## Introduction
 
-We keep tabs on daily tasks by writing notes in text editor, checklists in spreadsheet, calendar app and other available means. Regardless of the tool of choice, our goal for the most part is simply to define the task and report on progress. SILTA is aimed to reporting tasks with a simple web browser interface that can be easily adapted for multiple usecase scenarios.
+We keep tabs on daily tasks by writing notes in text editor, checklists in spreadsheet, calendar apps and other available means. Regardless of the tool of choice, our goal for the most part is simply to define the task and report on progress. SILTA is aimed to reporting tasks with a simple web browser interface that can be easily adapted for multiple usecase scenarios.
 
 **SILTA** application allows you to 
 
-* Track tasks dynamically with predefined details
-* Group series of tasks to process templates
-* Set status of individual tasks or process as a whole
+* Setup and change task details dynamically
+* Group series of tasks as process templates
+* Set task completion and reporting quick-and-easy
 * Query for tasks with matching details
 
 ## Linux setup
