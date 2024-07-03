@@ -11,7 +11,7 @@ We keep tabs on daily tasks by writing notes in text editor, checklists in sprea
 
 ## Linux setup
 
-**1. Install python using Linux package manager**
+**1. Install Python**
    - `$ yum install python3`
 
    - SQLite module for Python
