@@ -30,7 +30,7 @@ We keep tabs on daily tasks by writing notes in text editor, checklists in sprea
 
 **6. Change working directory**
 
-   - `$ cd silta-main`
+   - `$ cd silta-main/`
 
 **7. Set file permissions to executable**
 
