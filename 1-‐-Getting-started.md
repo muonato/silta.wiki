@@ -46,7 +46,7 @@ Socketserver 127.0.0.1:8000
 ```
 ## Windows setup
 
-**1. Download and install python**
+**1. Download and install Python**
 
    - https://www.python.org/downloads/windows/
 
