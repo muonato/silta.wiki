@@ -4,10 +4,10 @@ We keep tabs on daily tasks by writing notes in text editor, checklists in sprea
 
 **SILTA** application allows you to 
 
-* Setup and change task details dynamically
-* Group series of tasks as process templates
-* Set task completion and reporting quick-and-easy
-* Query for tasks with matching details
+* Add and remove task-specific attributes dynamically
+* Group tasks to reusable templates
+* Report on task progress and completion with ease
+* Query for tasks with matching attributes
 
 ## Linux setup
 
