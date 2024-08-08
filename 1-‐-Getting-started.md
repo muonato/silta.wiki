@@ -1,13 +1,13 @@
 ## Introduction
 
-Keeping tabs on daily tasks by using text editors, spreadsheet checklists or calendar applications may be daunting sometimes. Regardless of the tool of choice, typically the goal in simple terms is to outline the task and report on progress. SILTA is aimed at managing tasks using simple browser interface that can be easily adapted to varying usecases.
+Keeping tabs on daily tasks by using text editors, spreadsheet checklists or calendar applications may be daunting sometimes. Regardless of the tool of choice, typically the goal in simple terms is to outline the task and report on progress. SILTA is aimed at managing tasks by using a simple browser interface that can be easily adapted to varying usecases.
 
 **SILTA** application allows you to 
 
 * Add and remove task-specific attributes dynamically
-* Group tasks to reusable templates
+* Group tasks to reusable user-defined templates
 * Report on task progress and completion with ease
-* Query for tasks with matching attributes
+* Query for tasks matching with given attributes
 
 ## Linux setup
 
